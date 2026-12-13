@@ -1,0 +1,742 @@
+Altair Feko - FEKO Version 2026.1-8642 from 2026-05-10 [Release/2026.1.0 @adbd2788f295]
+          Altair Feko - PREFEKO Version 2026.1-8642 from 2026-05-10 [Release/2026.1.0 @adbd2788f295] [FEK: default 208; used 208] BINARY
+          CADFEKO version 2026.1-8642 from 2026-05-10
+          Unpublished work. Copyright 2026 Siemens
+          AMD(R) AOCL version AOCL-BLAS 5.2.0 Build 20260303 ; AOCL-LAPACK 5.2.0 Build 20260303, supports LAPACK 3.12.0
+Computer: PC WIN64 EM64T AOCL -- Slegion
+          Microsoft Windows 11  (Build 26300), Version 10.0.26300 x64 (SP 0.0)
+          AMD Ryzen 7 8845HS w/ Radeon 780M Graphics;  family 25 model 117 stepping 2 brand id 0; AVX-512 enabled processor
+          1 physical CPU with a total of 16 processors found (multi-core CPU with max. 8 cores per physical CPU)
+Threads:  OpenMP threading not used
+Date:     2026-12-03 16:59:17
+File:     grouped4_t30
+Memory:   Limited to physical available memory of 31.112 GByte
+          Installed memory 31.307 GByte, thereof free 7.731 GByte on Slegion
+MD5 check:B61B02F8C693E6F0A68D9D755DFBA261
+MD5 total:678E2BA4D61FAB0D4EE4450CA1770AAA
+Licence:  Student Edition
+
+ NOTE    33113: This is a Student Version of Feko
+ NOTE    35127: You are running a sequential version of Altair Feko, but it was detected that your machine has more than one core. For best performance, it would be recommended to run the parallel Feko Solver
+
+Spice Engine:  HyperSpice Version 2026.1-6449cb9a
+
+          Scaling of the geometry with factor  1.00000E-03
+
+          Volume of all tetrahedra in m*m*m:   6.24230E-06
+
+ NOTE    48752: Automatic setting of FEM element order by region label
+
+          Surface of all triangles in m*m:     8.58214E-03
+
+
+                    DATA OF FEM BASIS FUNCTION ORDER
+
+ Number of first order tetrahedra:           0
+ Number of second order tetrahedra:       6698
+
+
+                                DATA FOR MEMORY USAGE
+
+ Number of metallic triangles:                 3195                                max. triangles:    MAXNDR    =     4502
+ Number of magnetic conductor triangles:          0
+ Number of dielectric triangles:                  0
+ Number of aperture triangles:                    0
+ Number of RL-GO triangles:                       0
+ Number of windscreen triangles:                  0
+ Number of FEM surface triangles:              1307
+ Number of FEM modal port triangles:              0
+ Number of metallic segments:                     0                                max. segments:     MAXNSEG   =        0
+ Number of combined MoM/MTL segments:             0
+ Number of dielectr./magnet. cuboids:             0                                max. cuboids:      MAXNQUA   =        0
+ Number of tetrahedra:                         6698                                max. tetrahedra:   MAXNTETRA =     6698
+ Number of edges in PO region:                    0                                max. edges:        MAXPOKA   =        0
+ Number of wedges in PO region:                   0                                max. wedges:       MAXPOKL   =        0
+ Number of Fock regions:                          0                                max. Fock regions: MAXFOGE   =        0
+ Number of UTD triangles:                         0
+ Number of polygonal surfaces:                    0                                max. surfaces:     MAXPOLYF  =        0
+                                                                                   max. corner pts.:  MAXPOLYP  =        0
+ Number of UTD cylinders:                         0
+
+ Number of metallic edges (MoM):               4434  unknown:     4434 (electr.)   max. edges:        MAXNKA    =     6753
+                                                  0  unknown:        0 (magnet.)
+ Number of metallic edges (PO):                   0  unknown:        0 (electr.)
+                                                     unknown:        0 (magnet.)
+ Number of dielectric edges (MoM):                0  unknown:        0 (electr.)
+                                                  0                  0 (magnet.)
+ Number of dielectric edges (PO):                 0  unknown:        0 (electr.)
+                                                     unknown:        0 (magnet.)
+ Number of aperture edges (MoM):                  0  unknown:        0 (magnet.) 
+ Number of magnetic conductor edges (MoM):        0  unknown:        0 (magnet.)
+ Number of edges FEM/MoM surface:              2319  unknown:     2319 (electr.)
+                                               1602               1602 (magnet.)
+ Number of nodes between segments:                0  unknown:        0             max. nodes:        MAXNKNO   =        0
+ Number of connection points:                     0  unknown:        0             max. conn.:        MAXNV     =        0
+ Number of dielectric cuboids:                    0  unknown:        0             max. cuboids:      MAXNQUA   =        0
+ Number of magnetic cuboids:                      0  unknown:        0
+ Number of dielectric faces (VEP):                0  unknown:        0
+ Number of magnetic faces (VEP):                  0  unknown:        0
+
+ Number of basis functions for MoM:            4434  unknown:     4434             max. basisf.       MAXNZEILE =     4434
+ Number of basis functions for PO:                0  unknown:        0             max. basisf.       MAXNKAPO  =        0
+
+ Number of degrees of freedom for FEM:                      32810 (second order elements)
+
+ read from input file:
+PS       0    0    3    1    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+CG      -1    0   -1    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00-1.000E+00-1.000E+00 0.000E+00 0.000E+00
+ read from input file:
+DI       1    0   -1    0    0 3.380E+00 0.000E+00 0.000E+00 0.000E+00 2.700E-03 1.790E+03 0.000E+00 0.000E+00
+ read from input file:
+DI       0    0   -1    0    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+03 0.000E+00 0.000E+00
+ read from input file:
+LF       0    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00 1.000E-10 2.500E-14
+ read from input file:
+LF       4    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00 1.000E-10 2.500E-14
+ read from input file:
+LF       8    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.200E+00 1.000E-10 0.000E+00
+ read from input file:
+LF      12    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.200E+00 1.000E-10 0.000E+00
+ read from input file:
+LF       1    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00 1.000E-10 2.500E-14
+ read from input file:
+LF       5    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00 1.000E-10 2.500E-14
+ read from input file:
+LF       9    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.200E+00 1.000E-10 0.000E+00
+ read from input file:
+LF      13    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.200E+00 1.000E-10 0.000E+00
+ read from input file:
+LF       2    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00 1.000E-10 2.500E-14
+ read from input file:
+LF       6    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00 1.000E-10 2.500E-14
+ read from input file:
+LF      10    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.200E+00 1.000E-10 0.000E+00
+ read from input file:
+LF      14    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.200E+00 1.000E-10 0.000E+00
+ read from input file:
+LF       3    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00 1.000E-10 2.500E-14
+ read from input file:
+LF       7    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00 1.000E-10 2.500E-14
+ read from input file:
+LF      11    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.200E+00 1.000E-10 0.000E+00
+ read from input file:
+LF      15    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.200E+00 1.000E-10 0.000E+00
+ read from input file:
+PW       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+NC       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+FR       0    0    0    0    0 7.225E+09 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 3.000E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+OF       1    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+FF       1   91    2    0    0 0.000E+00 9.000E+01 1.000E+00 1.800E+02 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ 
+ 
+      ==============
+      CONFIGURATION: StandardConfiguration1
+      ==============
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   4.14938E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.66815E-03   2.70000E-03   0.00000E+00   2.25696E-02   1.79000E+03   6.24230E-06  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          TM_illumination
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.22500E+09
+ Wavelength in m:               LAMBDA =  4.14938E-02
+ Direction of incidence:        THETA =   30.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -5.00000E-01
+                                BETA0Z = -8.66025E-01
+ Wave number:                   BETA0  = ( 1.51425E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  8.66025E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  5.00000E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN_x01_y01
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              Port_x01_y01
+ Start point of the port in m:  x = -2.40000E-02, y = -2.08100E-02, z =  0.00000E+00
+ End point of the port in m:    x = -2.40000E-02, y = -1.98100E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x01_y02
+ Load index:                    2
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              Port_x01_y02
+ Start point of the port in m:  x = -2.40000E-02, y = -4.81000E-03, z =  0.00000E+00
+ End point of the port in m:    x = -2.40000E-02, y = -3.81000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x01_y03
+ Load index:                    3
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              Port_x01_y03
+ Start point of the port in m:  x = -2.40000E-02, y =  1.11900E-02, z =  0.00000E+00
+ End point of the port in m:    x = -2.40000E-02, y =  1.21900E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x01_y04
+ Load index:                    4
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              Port_x01_y04
+ Start point of the port in m:  x = -2.40000E-02, y =  2.71900E-02, z =  0.00000E+00
+ End point of the port in m:    x = -2.40000E-02, y =  2.81900E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x02_y01
+ Load index:                    5
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              Port_x02_y01
+ Start point of the port in m:  x = -8.00000E-03, y = -2.08100E-02, z =  0.00000E+00
+ End point of the port in m:    x = -8.00000E-03, y = -1.98100E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x02_y02
+ Load index:                    6
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              Port_x02_y02
+ Start point of the port in m:  x = -8.00000E-03, y = -4.81000E-03, z =  0.00000E+00
+ End point of the port in m:    x = -8.00000E-03, y = -3.81000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x02_y03
+ Load index:                    7
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              Port_x02_y03
+ Start point of the port in m:  x = -8.00000E-03, y =  1.11900E-02, z =  0.00000E+00
+ End point of the port in m:    x = -8.00000E-03, y =  1.21900E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x02_y04
+ Load index:                    8
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              Port_x02_y04
+ Start point of the port in m:  x = -8.00000E-03, y =  2.71900E-02, z =  0.00000E+00
+ End point of the port in m:    x = -8.00000E-03, y =  2.81900E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x03_y01
+ Load index:                    9
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              Port_x03_y01
+ Start point of the port in m:  x =  8.00000E-03, y = -2.08100E-02, z =  0.00000E+00
+ End point of the port in m:    x =  8.00000E-03, y = -1.98100E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x03_y02
+ Load index:                    10
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              Port_x03_y02
+ Start point of the port in m:  x =  8.00000E-03, y = -4.81000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  8.00000E-03, y = -3.81000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x03_y03
+ Load index:                    11
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              Port_x03_y03
+ Start point of the port in m:  x =  8.00000E-03, y =  1.11900E-02, z =  0.00000E+00
+ End point of the port in m:    x =  8.00000E-03, y =  1.21900E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x03_y04
+ Load index:                    12
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              Port_x03_y04
+ Start point of the port in m:  x =  8.00000E-03, y =  2.71900E-02, z =  0.00000E+00
+ End point of the port in m:    x =  8.00000E-03, y =  2.81900E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x04_y01
+ Load index:                    13
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              Port_x04_y01
+ Start point of the port in m:  x =  2.40000E-02, y = -2.08100E-02, z =  0.00000E+00
+ End point of the port in m:    x =  2.40000E-02, y = -1.98100E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x04_y02
+ Load index:                    14
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              Port_x04_y02
+ Start point of the port in m:  x =  2.40000E-02, y = -4.81000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  2.40000E-02, y = -3.81000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x04_y03
+ Load index:                    15
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              Port_x04_y03
+ Start point of the port in m:  x =  2.40000E-02, y =  1.11900E-02, z =  0.00000E+00
+ End point of the port in m:    x =  2.40000E-02, y =  1.21900E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+ Name:                          PIN_x04_y04
+ Load index:                    16
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              Port_x04_y04
+ Start point of the port in m:  x =  2.40000E-02, y =  2.71900E-02, z =  0.00000E+00
+ End point of the port in m:    x =  2.40000E-02, y =  2.81900E-02, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+
+               DATA FOR STORAGE OF THE MATRIX
+
+ Storage using single precision
+
+ Memory requirement for MoM matrix: 6768 rows * 8355 columns = 56546640 complex numbers
+ For the MoM matrix, a memory of 56546640 complex numbers is used (i.e. 431.417 MByte)
+ Storing the matrix and solving the linear set of equations in main memory (storage scheme 1)
+
+ Coupling MoM-FEM is taken into account
+ Memory requirement for the FEM coupling: 82.772 MByte
+
+ Non-zero entries in sparse FEM matrix: 468596 complex numbers
+ Memory requirement for the FEM matrix: 5.488 MByte (sparse symmetrical storage)
+
+
+     CPU time for calculation of the MoM matrix elements:      93.476 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.262 seconds
+     Run time for preconditioning:       0.262 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  1.29638E+04
+
+               Floating point performance for LU decomposition:
+                            58.406 GFLOPS(SP) for CPU-time      14.066 seconds
+                            58.406 GFLOPS(SP) for run-time      14.066 seconds
+
+     CPU time for calculation of the FEM matrix elements:       0.193 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:              6061
+               Non-zero entries in preconditioning matrix:           57393
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                      294234
+               Memory usage for the preconditioning: 5.034 MByte
+
+     CPU time for preconditioning:       0.090 seconds
+     Run time for preconditioning:       0.090 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 604.387 MByte of memory has been allocated dynamically
+     (peak memory usage of 604.387 MByte so far)
+
+     Stopping after 42 iterations with a minimum residuum of  1.78473E-03
+
+     CPU time for solving the linear set of equations:      28.122 seconds
+     Run time for solving the linear set of equations:      28.122 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+            PIN_x01_y01 |      1 | -9.1205E-03 -4.7729E-03  5.4330E-06 -1.0411E-05  1.0000E+00 -8.7660E+02    6.8950E-11   | Series RLC circuit
+            PIN_x01_y02 |      2 | -4.0702E-03 -8.8724E-03  1.0116E-05 -4.6547E-06  1.0000E+00 -8.7660E+02    6.2001E-11   | Series RLC circuit
+            PIN_x01_y03 |      3 |  1.5893E-03  2.6664E-04  1.9885E-04 -1.2232E-04  5.2000E+00  4.5396E+00    1.4171E-07   | Series RL circuit
+            PIN_x01_y04 |      4 | -4.0218E-04  1.4740E-03  9.6540E-05  1.9918E-04  5.2000E+00  4.5396E+00    1.2738E-07   | Series RL circuit
+            PIN_x02_y01 |      5 | -6.9498E-03 -9.6505E-03  1.1000E-05 -7.9407E-06  1.0000E+00 -8.7660E+02    9.2027E-11   | Series RLC circuit
+            PIN_x02_y02 |      6 | -8.1563E-05 -6.7567E-03  7.7077E-06 -1.0184E-07  1.0000E+00 -8.7660E+02    2.9710E-11   | Series RLC circuit
+            PIN_x02_y03 |      7 |  1.4223E-03  1.3786E-04  1.6836E-04 -1.2046E-04  5.2000E+00  4.5396E+00    1.1142E-07   | Series RL circuit
+            PIN_x02_y04 |      8 | -3.3744E-04  1.5934E-03  1.1498E-04  2.0604E-04  5.2000E+00  4.5396E+00    1.4475E-07   | Series RL circuit
+            PIN_x03_y01 |      9 | -5.7235E-03 -6.8626E-03  7.8213E-06 -6.5382E-06  1.0000E+00 -8.7660E+02    5.1960E-11   | Series RLC circuit
+            PIN_x03_y02 |     10 | -3.5801E-04 -7.8247E-03  8.9258E-06 -4.1859E-07  1.0000E+00 -8.7660E+02    3.9922E-11   | Series RLC circuit
+            PIN_x03_y03 |     11 |  1.4744E-03  4.5080E-05  1.6520E-04 -1.3555E-04  5.2000E+00  4.5396E+00    1.1873E-07   | Series RL circuit
+            PIN_x03_y04 |     12 | -3.7421E-04  1.6020E-03  1.1179E-04  2.1049E-04  5.2000E+00  4.5396E+00    1.4769E-07   | Series RL circuit
+            PIN_x04_y01 |     13 | -9.9923E-03 -7.1471E-03  8.1403E-06 -1.1408E-05  1.0000E+00 -8.7660E+02    9.8206E-11   | Series RLC circuit
+            PIN_x04_y02 |     14 | -3.4838E-03 -7.5863E-03  8.6498E-06 -3.9841E-06  1.0000E+00 -8.7660E+02    4.5346E-11   | Series RLC circuit
+            PIN_x04_y03 |     15 |  1.6503E-03  1.0505E-04  1.9011E-04 -1.4576E-04  5.2000E+00  4.5396E+00    1.4921E-07   | Series RL circuit
+            PIN_x04_y04 |     16 | -4.3783E-04  1.4768E-03  9.2913E-05  2.0288E-04  5.2000E+00  4.5396E+00    1.2946E-07   | Series RL circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    1.0708E-06 W
+
+          Total loss metal and layered dielectric:    1.0708E-06 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  1.33863E-06   1.07085E-06   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    2.67787E-07
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               1.0708E-06 W
+          Dielectric:                                 2.6779E-07 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    1.3386E-06 W
+
+
+     Memory requirement for the fast method for far field calculations: 576.672 kByte
+
+
+ Far field request with name: FarField1
+
+
+                     FAST METHOD FOR FAR FIELD CALCULATIONS
+
+                                    enabled
+
+
+      VALUES OF THE SCATTERED ELECTRIC FIELD STRENGTH IN THE FAR FIELD in V
+                    Factor e^(-j*Re{BETA}*R)/R not considered
+
+      LOCATION           ETHETA             EPHI           scattering cross section          POLARISATION
+   THETA    PHI      magn.    phase     magn.    phase        in m*m                     axial r. angle   direction
+    0.00   90.00   5.974E-02   80.32  9.275E-04  -62.93      4.48538E-02                 0.0093   179.29   LINEAR
+    1.00   90.00   5.971E-02   79.95  9.368E-04  -61.90      4.48076E-02                 0.0097   179.29   LINEAR
+    2.00   90.00   5.950E-02   79.53  9.451E-04  -60.74      4.44920E-02                 0.0102   179.30   RIGHT 
+    3.00   90.00   5.911E-02   79.06  9.525E-04  -59.48      4.39178E-02                 0.0107   179.31   RIGHT 
+    4.00   90.00   5.856E-02   78.52  9.591E-04  -58.13      4.30998E-02                 0.0112   179.32   RIGHT 
+    5.00   90.00   5.784E-02   77.93  9.649E-04  -56.68      4.20560E-02                 0.0119   179.33   RIGHT 
+    6.00   90.00   5.698E-02   77.27  9.701E-04  -55.15      4.08073E-02                 0.0126   179.34   RIGHT 
+    7.00   90.00   5.597E-02   76.55  9.746E-04  -53.56      3.93769E-02                 0.0133   179.36   RIGHT 
+    8.00   90.00   5.483E-02   75.76  9.786E-04  -51.90      3.77899E-02                 0.0141   179.38   RIGHT 
+    9.00   90.00   5.357E-02   74.90  9.821E-04  -50.19      3.60723E-02                 0.0150   179.40   RIGHT 
+   10.00   90.00   5.220E-02   73.96  9.852E-04  -48.45      3.42508E-02                 0.0159   179.42   RIGHT 
+   11.00   90.00   5.073E-02   72.95  9.878E-04  -46.67      3.23523E-02                 0.0169   179.45   RIGHT 
+   12.00   90.00   4.918E-02   71.85  9.901E-04  -44.88      3.04031E-02                 0.0180   179.48   RIGHT 
+   13.00   90.00   4.755E-02   70.65  9.920E-04  -43.09      2.84286E-02                 0.0191   179.52   RIGHT 
+   14.00   90.00   4.587E-02   69.36  9.934E-04  -41.30      2.64527E-02                 0.0203   179.56   RIGHT 
+   15.00   90.00   4.414E-02   67.96  9.945E-04  -39.52      2.44976E-02                 0.0215   179.61   RIGHT 
+   16.00   90.00   4.238E-02   66.45  9.951E-04  -37.77      2.25838E-02                 0.0228   179.67   RIGHT 
+   17.00   90.00   4.060E-02   64.81  9.952E-04  -36.06      2.07289E-02                 0.0241   179.74   RIGHT 
+   18.00   90.00   3.882E-02   63.03  9.948E-04  -34.39      1.89488E-02                 0.0254   179.81   RIGHT 
+   19.00   90.00   3.704E-02   61.11  9.936E-04  -32.77      1.72562E-02                 0.0268   179.90   RIGHT 
+   20.00   90.00   3.529E-02   59.04  9.918E-04  -31.21      1.56617E-02                 0.0281   179.99   RIGHT 
+   21.00   90.00   3.357E-02   56.79  9.891E-04  -29.73      1.41732E-02                 0.0294  -179.90   RIGHT 
+   22.00   90.00   3.190E-02   54.37  9.856E-04  -28.31      1.27962E-02                 0.0306  -179.77   RIGHT 
+   23.00   90.00   3.028E-02   51.75  9.811E-04  -26.98      1.15340E-02                 0.0318  -179.64   RIGHT 
+   24.00   90.00   2.873E-02   48.94  9.755E-04  -25.74      1.03875E-02                 0.0327  -179.49   RIGHT 
+   25.00   90.00   2.727E-02   45.91  9.688E-04  -24.59      9.35590E-03                 0.0335  -179.32   RIGHT 
+   26.00   90.00   2.589E-02   42.68  9.610E-04  -23.53      8.43666E-03                 0.0340     0.86   RIGHT 
+   27.00   90.00   2.462E-02   39.23  9.519E-04  -22.57      7.62573E-03                 0.0341     1.05   RIGHT 
+   28.00   90.00   2.344E-02   35.58  9.416E-04  -21.72      6.91783E-03                 0.0338     1.24   RIGHT 
+   29.00   90.00   2.238E-02   31.75  9.300E-04  -20.98      6.30672E-03                 0.0330     1.44   RIGHT 
+   30.00   90.00   2.144E-02   27.75  9.171E-04  -20.36      5.78542E-03                 0.0318     1.64   RIGHT 
+   31.00   90.00   2.061E-02   23.61  9.030E-04  -19.85      5.34642E-03                 0.0301     1.82   RIGHT 
+   32.00   90.00   1.989E-02   19.39  8.876E-04  -19.47      4.98192E-03                 0.0280     1.99   RIGHT 
+   33.00   90.00   1.929E-02   15.11  8.711E-04  -19.22      4.68400E-03                 0.0254     2.14   RIGHT 
+   34.00   90.00   1.879E-02   10.83  8.534E-04  -19.11      4.44480E-03                 0.0226     2.26   RIGHT 
+   35.00   90.00   1.839E-02    6.60  8.347E-04  -19.13      4.25666E-03                 0.0197     2.34   RIGHT 
+   36.00   90.00   1.807E-02    2.46  8.151E-04  -19.31      4.11225E-03                 0.0167     2.40   RIGHT 
+   37.00   90.00   1.783E-02   -1.54  7.947E-04  -19.65      4.00465E-03                 0.0138     2.43   RIGHT 
+   38.00   90.00   1.766E-02   -5.38  7.737E-04  -20.15      3.92745E-03                 0.0112     2.43   RIGHT 
+   39.00   90.00   1.754E-02   -9.03  7.521E-04  -20.83      3.87478E-03                 0.0088     2.40   LINEAR
+   40.00   90.00   1.747E-02  -12.47  7.302E-04  -21.70      3.84136E-03                 0.0067     2.36   LINEAR
+   41.00   90.00   1.743E-02  -15.70  7.081E-04  -22.76      3.82250E-03                 0.0050     2.31   LINEAR
+   42.00   90.00   1.741E-02  -18.72  6.861E-04  -24.03      3.81411E-03                 0.0036     2.25   LINEAR
+   43.00   90.00   1.741E-02  -21.52  6.644E-04  -25.52      3.81268E-03                 0.0027     2.18   LINEAR
+   44.00   90.00   1.741E-02  -24.12  6.432E-04  -27.24      3.81528E-03                 0.0020     2.11   LINEAR
+   45.00   90.00   1.742E-02  -26.53  6.228E-04  -29.19      3.81949E-03                 0.0017     2.04   LINEAR
+   46.00   90.00   1.743E-02  -28.75  6.033E-04  -31.38      3.82336E-03                 0.0016     1.98   LINEAR
+   47.00   90.00   1.744E-02  -30.80  5.851E-04  -33.81      3.82540E-03                 0.0018     1.92   LINEAR
+   48.00   90.00   1.744E-02  -32.69  5.684E-04  -36.47      3.82452E-03                 0.0021     1.86   LINEAR
+   49.00   90.00   1.743E-02  -34.43  5.535E-04  -39.37      3.81997E-03                 0.0027     1.81   LINEAR
+   50.00   90.00   1.741E-02  -36.04  5.405E-04  -42.47      3.81130E-03                 0.0035     1.77   LINEAR
+   51.00   90.00   1.738E-02  -37.52  5.297E-04  -45.76      3.79830E-03                 0.0044     1.73   LINEAR
+   52.00   90.00   1.734E-02  -38.89  5.212E-04  -49.19      3.78100E-03                 0.0054     1.69   LINEAR
+   53.00   90.00   1.729E-02  -40.16  5.151E-04  -52.73      3.75958E-03                 0.0065     1.67   LINEAR
+   54.00   90.00   1.723E-02  -41.33  5.114E-04  -56.34      3.73435E-03                 0.0077     1.64   LINEAR
+   55.00   90.00   1.716E-02  -42.41  5.101E-04  -59.96      3.70573E-03                 0.0090     1.62   LINEAR
+   56.00   90.00   1.709E-02  -43.41  5.112E-04  -63.55      3.67422E-03                 0.0103     1.61   RIGHT 
+   57.00   90.00   1.701E-02  -44.35  5.144E-04  -67.07      3.64034E-03                 0.0117     1.60   RIGHT 
+   58.00   90.00   1.693E-02  -45.21  5.197E-04  -70.47      3.60467E-03                 0.0131     1.59   RIGHT 
+   59.00   90.00   1.684E-02  -46.02  5.268E-04  -73.74      3.56776E-03                 0.0145     1.59   RIGHT 
+   60.00   90.00   1.675E-02  -46.77  5.355E-04  -76.84      3.53018E-03                 0.0160     1.59   RIGHT 
+   61.00   90.00   1.666E-02  -47.48  5.455E-04  -79.77      3.49247E-03                 0.0175     1.59   RIGHT 
+   62.00   90.00   1.657E-02  -48.14  5.566E-04  -82.52      3.45515E-03                 0.0189     1.59   RIGHT 
+   63.00   90.00   1.648E-02  -48.77  5.685E-04  -85.09      3.41869E-03                 0.0204     1.59   RIGHT 
+   64.00   90.00   1.640E-02  -49.36  5.811E-04  -87.48      3.38353E-03                 0.0219     1.60   RIGHT 
+   65.00   90.00   1.632E-02  -49.92  5.942E-04  -89.70      3.35008E-03                 0.0233     1.60   RIGHT 
+   66.00   90.00   1.624E-02  -50.45  6.074E-04  -91.76      3.31869E-03                 0.0247     1.61   RIGHT 
+   67.00   90.00   1.617E-02  -50.96  6.207E-04  -93.68      3.28969E-03                 0.0260     1.62   RIGHT 
+   68.00   90.00   1.610E-02  -51.45  6.340E-04  -95.46      3.26334E-03                 0.0273     1.62   RIGHT 
+   69.00   90.00   1.604E-02  -51.92  6.470E-04  -97.11      3.23989E-03                 0.0286     1.63   RIGHT 
+   70.00   90.00   1.599E-02  -52.38  6.597E-04  -98.64      3.21953E-03                 0.0298     1.64   RIGHT 
+   71.00   90.00   1.595E-02  -52.83  6.720E-04 -100.08      3.20243E-03                 0.0309     1.64   RIGHT 
+   72.00   90.00   1.591E-02  -53.26  6.838E-04 -101.41      3.18871E-03                 0.0320     1.64   RIGHT 
+   73.00   90.00   1.589E-02  -53.69  6.949E-04 -102.67      3.17847E-03                 0.0330     1.65   RIGHT 
+   74.00   90.00   1.587E-02  -54.11  7.054E-04 -103.85      3.17178E-03                 0.0339     1.65   RIGHT 
+   75.00   90.00   1.586E-02  -54.53  7.152E-04 -104.96      3.16867E-03                 0.0347     1.65   RIGHT 
+   76.00   90.00   1.586E-02  -54.94  7.242E-04 -106.01      3.16916E-03                 0.0355     1.65   RIGHT 
+   77.00   90.00   1.587E-02  -55.35  7.325E-04 -107.00      3.17324E-03                 0.0362     1.64   RIGHT 
+   78.00   90.00   1.589E-02  -55.75  7.399E-04 -107.95      3.18086E-03                 0.0368     1.64   RIGHT 
+   79.00   90.00   1.592E-02  -56.16  7.464E-04 -108.85      3.19196E-03                 0.0373     1.63   RIGHT 
+   80.00   90.00   1.596E-02  -56.56  7.521E-04 -109.72      3.20646E-03                 0.0377     1.62   RIGHT 
+   81.00   90.00   1.600E-02  -56.95  7.570E-04 -110.55      3.22424E-03                 0.0380     1.61   RIGHT 
+   82.00   90.00   1.605E-02  -57.35  7.609E-04 -111.34      3.24516E-03                 0.0383     1.60   RIGHT 
+   83.00   90.00   1.611E-02  -57.74  7.639E-04 -112.12      3.26907E-03                 0.0385     1.58   RIGHT 
+   84.00   90.00   1.618E-02  -58.13  7.661E-04 -112.86      3.29577E-03                 0.0386     1.57   RIGHT 
+   85.00   90.00   1.625E-02  -58.52  7.673E-04 -113.59      3.32505E-03                 0.0387     1.55   RIGHT 
+   86.00   90.00   1.633E-02  -58.90  7.676E-04 -114.30      3.35665E-03                 0.0387     1.53   RIGHT 
+   87.00   90.00   1.641E-02  -59.28  7.671E-04 -114.99      3.39028E-03                 0.0386     1.51   RIGHT 
+   88.00   90.00   1.649E-02  -59.66  7.657E-04 -115.67      3.42564E-03                 0.0385     1.49   RIGHT 
+   89.00   90.00   1.658E-02  -60.02  7.633E-04 -116.33      3.46237E-03                 0.0383     1.47   RIGHT 
+   90.00   90.00   1.667E-02  -60.38  7.601E-04 -116.98      3.50008E-03                 0.0380     1.44   RIGHT 
+    0.00  270.00   5.974E-02  -99.68  9.275E-04  117.07      4.48538E-02                 0.0093    -0.71   LINEAR
+    1.00  270.00   5.958E-02  -99.38  9.173E-04  116.15      4.46237E-02                 0.0089    -0.72   LINEAR
+    2.00  270.00   5.924E-02  -99.13  9.061E-04  115.37      4.41149E-02                 0.0087    -0.72   LINEAR
+    3.00  270.00   5.871E-02  -98.94  8.939E-04  114.72      4.33296E-02                 0.0084    -0.73   LINEAR
+    4.00  270.00   5.799E-02  -98.82  8.806E-04  114.22      4.22746E-02                 0.0083    -0.73   LINEAR
+    5.00  270.00   5.709E-02  -98.75  8.665E-04  113.87      4.09616E-02                 0.0082    -0.73   LINEAR
+    6.00  270.00   5.599E-02  -98.76  8.514E-04  113.69      3.94064E-02                 0.0082    -0.74   LINEAR
+    7.00  270.00   5.472E-02  -98.83  8.355E-04  113.67      3.76294E-02                 0.0082    -0.74   LINEAR
+    8.00  270.00   5.326E-02  -98.99  8.190E-04  113.83      3.56548E-02                 0.0083    -0.74   LINEAR
+    9.00  270.00   5.163E-02  -99.23  8.019E-04  114.17      3.35102E-02                 0.0085    -0.74   LINEAR
+   10.00  270.00   4.984E-02  -99.56  7.844E-04  114.71      3.12264E-02                 0.0089    -0.75   LINEAR
+   11.00  270.00   4.790E-02 -100.01  7.667E-04  115.44      2.88364E-02                 0.0093    -0.75   LINEAR
+   12.00  270.00   4.581E-02 -100.58  7.491E-04  116.38      2.63750E-02                 0.0098    -0.75   LINEAR
+   13.00  270.00   4.358E-02 -101.29  7.317E-04  117.52      2.38780E-02                 0.0105    -0.75   RIGHT 
+   14.00  270.00   4.124E-02 -102.17  7.148E-04  118.87      2.13815E-02                 0.0114    -0.75   RIGHT 
+   15.00  270.00   3.880E-02 -103.25  6.986E-04  120.43      1.89214E-02                 0.0124    -0.75   RIGHT 
+   16.00  270.00   3.626E-02 -104.57  6.835E-04  122.19      1.65325E-02                 0.0137    -0.74   RIGHT 
+   17.00  270.00   3.367E-02 -106.20  6.696E-04  124.14      1.42478E-02                 0.0153    -0.73   RIGHT 
+   18.00  270.00   3.102E-02 -108.19  6.573E-04  126.26      1.20983E-02                 0.0172    -0.71   RIGHT 
+   19.00  270.00   2.836E-02 -110.66  6.465E-04  128.54      1.01117E-02                 0.0196    -0.67   RIGHT 
+   20.00  270.00   2.571E-02 -113.74  6.377E-04  130.94      8.31280E-03                 0.0224    -0.61   RIGHT 
+   21.00  270.00   2.312E-02 -117.61  6.308E-04  133.43      6.72250E-03                 0.0258    -0.51   RIGHT 
+   22.00  270.00   2.064E-02 -122.53  6.259E-04  135.99      5.35780E-03                 0.0297    -0.35   RIGHT 
+   23.00  270.00   1.834E-02 -128.80  6.230E-04  138.56      4.23148E-03                 0.0339    -0.09   RIGHT 
+   24.00  270.00   1.632E-02 -136.80  6.221E-04  141.12      3.35207E-03                 0.0378  -179.70   RIGHT 
+   25.00  270.00   1.471E-02 -146.80  6.231E-04  143.63      2.72383E-03                 0.0397  -179.15   RIGHT 
+   26.00  270.00   1.365E-02 -158.73  6.257E-04  146.06      2.34679E-03                 0.0376  -178.50   RIGHT 
+   27.00  270.00   1.327E-02 -171.88  6.299E-04  148.37      2.21701E-03                 0.0303  -177.91   RIGHT 
+   28.00  270.00   1.359E-02  175.09  6.353E-04  150.55      2.32673E-03                 0.0194  -177.56   RIGHT 
+   29.00  270.00   1.455E-02  163.41  6.416E-04  152.59      2.66477E-03                 0.0083  -177.52   LINEAR
+   30.00  270.00   1.599E-02  153.70  6.488E-04  154.47      3.21684E-03                 0.0005  -177.68   LINEAR
+   31.00  270.00   1.775E-02  145.93  6.564E-04  156.18      3.96598E-03                 0.0066  -177.92   LINEAR
+   32.00  270.00   1.972E-02  139.79  6.643E-04  157.73      4.89298E-03                 0.0104  -178.16   LEFT  
+   33.00  270.00   2.180E-02  134.94  6.723E-04  159.12      5.97690E-03                 0.0126  -178.39   LEFT  
+   34.00  270.00   2.392E-02  131.06  6.800E-04  160.35      7.19545E-03                 0.0139  -178.58   LEFT  
+   35.00  270.00   2.604E-02  127.91  6.874E-04  161.42      8.52556E-03                 0.0146  -178.74   LEFT  
+   36.00  270.00   2.812E-02  125.32  6.943E-04  162.35      9.94373E-03                 0.0149  -178.87   LEFT  
+   37.00  270.00   3.015E-02  123.16  7.005E-04  163.14      1.14265E-02                 0.0149  -178.98   LEFT  
+   38.00  270.00   3.210E-02  121.33  7.059E-04  163.81      1.29510E-02                 0.0148  -179.07   LEFT  
+   39.00  270.00   3.396E-02  119.76  7.104E-04  164.35      1.44948E-02                 0.0147  -179.15   LEFT  
+   40.00  270.00   3.572E-02  118.39  7.139E-04  164.78      1.60370E-02                 0.0145  -179.21   LEFT  
+   41.00  270.00   3.737E-02  117.20  7.165E-04  165.10      1.75578E-02                 0.0142  -179.26   LEFT  
+   42.00  270.00   3.892E-02  116.13  7.179E-04  165.33      1.90392E-02                 0.0140  -179.31   LEFT  
+   43.00  270.00   4.035E-02  115.18  7.184E-04  165.46      2.04647E-02                 0.0137  -179.35   LEFT  
+   44.00  270.00   4.166E-02  114.31  7.177E-04  165.51      2.18199E-02                 0.0134  -179.38   LEFT  
+   45.00  270.00   4.286E-02  113.52  7.159E-04  165.48      2.30925E-02                 0.0132  -179.41   LEFT  
+   46.00  270.00   4.394E-02  112.79  7.131E-04  165.38      2.42718E-02                 0.0129  -179.44   LEFT  
+   47.00  270.00   4.491E-02  112.10  7.092E-04  165.21      2.53496E-02                 0.0126  -179.46   LEFT  
+   48.00  270.00   4.576E-02  111.46  7.044E-04  164.97      2.63193E-02                 0.0124  -179.48   LEFT  
+   49.00  270.00   4.650E-02  110.85  6.985E-04  164.68      2.71763E-02                 0.0121  -179.49   LEFT  
+   50.00  270.00   4.713E-02  110.26  6.918E-04  164.34      2.79180E-02                 0.0119  -179.51   LEFT  
+   51.00  270.00   4.765E-02  109.69  6.842E-04  163.94      2.85431E-02                 0.0117  -179.52   LEFT  
+   52.00  270.00   4.808E-02  109.14  6.757E-04  163.49      2.90521E-02                 0.0114  -179.53   LEFT  
+   53.00  270.00   4.840E-02  108.60  6.665E-04  163.01      2.94469E-02                 0.0112  -179.54   LEFT  
+   54.00  270.00   4.864E-02  108.07  6.566E-04  162.48      2.97305E-02                 0.0110  -179.55   LEFT  
+   55.00  270.00   4.878E-02  107.55  6.461E-04  161.92      2.99072E-02                 0.0108  -179.56   LEFT  
+   56.00  270.00   4.884E-02  107.02  6.349E-04  161.32      2.99819E-02                 0.0106  -179.57   LEFT  
+   57.00  270.00   4.882E-02  106.49  6.232E-04  160.69      2.99605E-02                 0.0104  -179.57   LEFT  
+   58.00  270.00   4.873E-02  105.96  6.111E-04  160.04      2.98495E-02                 0.0102  -179.58   LEFT  
+   59.00  270.00   4.858E-02  105.42  5.985E-04  159.36      2.96556E-02                 0.0100  -179.58   LINEAR
+   60.00  270.00   4.835E-02  104.88  5.855E-04  158.66      2.93862E-02                 0.0098  -179.59   LINEAR
+   61.00  270.00   4.808E-02  104.32  5.721E-04  157.94      2.90485E-02                 0.0096  -179.60   LINEAR
+   62.00  270.00   4.775E-02  103.76  5.585E-04  157.20      2.86502E-02                 0.0094  -179.60   LINEAR
+   63.00  270.00   4.737E-02  103.17  5.447E-04  156.45      2.81986E-02                 0.0092  -179.61   LINEAR
+   64.00  270.00   4.695E-02  102.58  5.306E-04  155.69      2.77012E-02                 0.0090  -179.61   LINEAR
+   65.00  270.00   4.649E-02  101.96  5.163E-04  154.92      2.71651E-02                 0.0089  -179.62   LINEAR
+   66.00  270.00   4.600E-02  101.33  5.019E-04  154.14      2.65973E-02                 0.0087  -179.62   LINEAR
+   67.00  270.00   4.549E-02  100.68  4.873E-04  153.36      2.60043E-02                 0.0085  -179.63   LINEAR
+   68.00  270.00   4.495E-02  100.01  4.727E-04  152.59      2.53925E-02                 0.0084  -179.63   LINEAR
+   69.00  270.00   4.439E-02   99.31  4.580E-04  151.82      2.47677E-02                 0.0082  -179.64   LINEAR
+   70.00  270.00   4.382E-02   98.60  4.432E-04  151.05      2.41357E-02                 0.0080  -179.65   LINEAR
+   71.00  270.00   4.324E-02   97.86  4.283E-04  150.30      2.35014E-02                 0.0079  -179.65   LINEAR
+   72.00  270.00   4.266E-02   97.09  4.135E-04  149.55      2.28695E-02                 0.0077  -179.66   LINEAR
+   73.00  270.00   4.207E-02   96.30  3.986E-04  148.83      2.22445E-02                 0.0075  -179.67   LINEAR
+   74.00  270.00   4.149E-02   95.48  3.836E-04  148.12      2.16302E-02                 0.0073  -179.68   LINEAR
+   75.00  270.00   4.091E-02   94.64  3.687E-04  147.44      2.10301E-02                 0.0072  -179.69   LINEAR
+   76.00  270.00   4.034E-02   93.78  3.538E-04  146.79      2.04473E-02                 0.0070  -179.70   LINEAR
+   77.00  270.00   3.978E-02   92.89  3.388E-04  146.17      1.98847E-02                 0.0068  -179.71   LINEAR
+   78.00  270.00   3.923E-02   91.97  3.239E-04  145.59      1.93446E-02                 0.0066  -179.72   LINEAR
+   79.00  270.00   3.871E-02   91.03  3.090E-04  145.05      1.88293E-02                 0.0065  -179.73   LINEAR
+   80.00  270.00   3.820E-02   90.07  2.940E-04  144.57      1.83404E-02                 0.0063  -179.74   LINEAR
+   81.00  270.00   3.772E-02   89.09  2.791E-04  144.14      1.78797E-02                 0.0061  -179.76   LINEAR
+   82.00  270.00   3.726E-02   88.08  2.641E-04  143.78      1.74484E-02                 0.0059  -179.77   LINEAR
+   83.00  270.00   3.683E-02   87.07  2.492E-04  143.49      1.70476E-02                 0.0056  -179.79   LINEAR
+   84.00  270.00   3.643E-02   86.03  2.343E-04  143.30      1.66783E-02                 0.0054  -179.80   LINEAR
+   85.00  270.00   3.606E-02   84.99  2.193E-04  143.21      1.63410E-02                 0.0052  -179.82   LINEAR
+   86.00  270.00   3.572E-02   83.94  2.044E-04  143.25      1.60365E-02                 0.0049  -179.83   LINEAR
+   87.00  270.00   3.542E-02   82.88  1.894E-04  143.44      1.57651E-02                 0.0047  -179.85   LINEAR
+   88.00  270.00   3.515E-02   81.82  1.745E-04  143.82      1.55273E-02                 0.0044  -179.87   LINEAR
+   89.00  270.00   3.492E-02   80.77  1.597E-04  144.44      1.53232E-02                 0.0041  -179.88   LINEAR
+   90.00  270.00   3.472E-02   79.72  1.449E-04  145.37      1.51530E-02                 0.0038  -179.90   LINEAR
+
+   Integration of the normal component of the Poynting vector in the angular
+   grid DTHETA =    1.00 deg. and DPHI =  180.00 deg. (182 sample points)
+     angular range THETA        angular range PHI       radiated power
+    -0.50 ..  90.50 deg.       0.00 .. 360.00 deg.     8.58668E-06 Watt
+     0.00 ..  90.00 deg.      90.00 .. 270.00 deg.     4.26633E-06 Watt
+   Polarisation dependent radiated power:
+        horizontal polarisation:    1.73061E-09 Watt (  0.04 %)
+        vertical polarisation:      4.26460E-06 Watt ( 99.96 %)
+        S polarisation:             2.09810E-06 Watt ( 49.18 %)
+        Z polarisation:             2.16823E-06 Watt ( 50.82 %)
+        left hand circular pol.:    2.13807E-06 Watt ( 50.12 %)
+        right hand circular pol.:   2.12826E-06 Watt ( 49.88 %)
+
+ read from buffer:
+EN       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                    SUMMARY OF REQUIRED TIMES IN SECONDS
+
+                                                   CPU-time       runtime
+ Reading and constructing the geometry                0.147         0.146
+ Checking the geometry                                0.051         0.052
+ Initialisation of the Green's function               0.000         0.000
+ Calculation of coupling for PO/Fock                  0.000         0.000
+ Transformation to equivalent sources                 0.000         0.000
+ Ray launching/tracing phase of RL-GO                 0.000         0.000
+ Ray tracing phase of faceted UTD                     0.000         0.000
+ Calculation of matrix elements                      93.741        93.742
+ Calculation of right-hand side vector                0.017         0.016
+ Preconditioning system of linear equations           0.352         0.352
+ Solution of the system of linear equations          28.122        28.122
+ Calculation of characteristic modes                  0.000         0.000
+ Write/Read solution coefficients (.str file)         0.063         0.062
+ Determination of surface currents                    0.000         0.000
+ Calculation of impedances/powers/losses              0.137         0.137
+ Calculation of averaged SAR values                   0.000         0.000
+ Calculation of power receiving antenna               0.000         0.000
+ Calculation of cable coupling                        0.000         0.000
+ Calculation of error estimates                       0.000         0.000
+ Calculation of electric near field                   0.000         0.000
+ Calculation of magnetic near field                   0.000         0.000
+ Calculation of far field                             0.405         0.406
+                                    other             0.153         0.153
+                                               ------------  ------------
+                                 total times:       123.188       123.188
+                       (total times in hours:         0.034         0.034)
+
+ Peak memory usage during the whole solution: 604.479 MByte
+
+Finished: 2026-12-03 17:01:20

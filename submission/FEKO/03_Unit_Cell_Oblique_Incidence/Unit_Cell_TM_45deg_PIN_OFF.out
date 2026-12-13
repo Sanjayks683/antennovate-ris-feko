@@ -1,0 +1,3314 @@
+Altair Feko - FEKO Version 2026.1-8642 from 2026-05-10 [Release/2026.1.0 @adbd2788f295]
+          Altair Feko - PREFEKO Version 2026.1-8642 from 2026-05-10 [Release/2026.1.0 @adbd2788f295] [FEK: default 208; used 208] BINARY
+          CADFEKO version 2026.1-8642 from 2026-05-10
+          Unpublished work. Copyright 2026 Siemens
+          AMD(R) AOCL version AOCL-BLAS 5.2.0 Build 20260303 ; AOCL-LAPACK 5.2.0 Build 20260303, supports LAPACK 3.12.0
+Computer: PC WIN64 EM64T AOCL -- Slegion
+          Microsoft Windows 11  (Build 26300), Version 10.0.26300 x64 (SP 0.0)
+          AMD Ryzen 7 8845HS w/ Radeon 780M Graphics;  family 25 model 117 stepping 2 brand id 0; AVX-512 enabled processor
+          1 physical CPU with a total of 16 processors found (multi-core CPU with max. 8 cores per physical CPU)
+Threads:  OpenMP threading not used
+Date:     2026-11-06 01:02:17
+File:     ANG_TM45_off
+Memory:   Limited to physical available memory of 31.112 GByte
+          Installed memory 31.307 GByte, thereof free 8.366 GByte on Slegion
+MD5 check:8E13792E2120F1C5B5E423C749DEFC97
+MD5 total:F53A759FECF0D86F91C770F9F13B3C55
+Licence:  Student Edition
+
+ NOTE    33113: This is a Student Version of Feko
+ NOTE    35127: You are running a sequential version of Altair Feko, but it was detected that your machine has more than one core. For best performance, it would be recommended to run the parallel Feko Solver
+
+Spice Engine:  HyperSpice Version 2026.1-6449cb9a
+
+          Scaling of the geometry with factor  1.00000E-03
+
+
+                         DATA FOR THE PERIODIC GREEN'S FUNCTION
+
+ Periodic dimension:                    2
+
+ Lattice vector origin in m       X = -8.00000E-03
+                                  Y = -8.00000E-03
+                                  Z =  0.00000E+00
+
+ Lattice vector u1 in m        A1X  =  1.60000E-02
+                               A1Y  =  0.00000E+00
+                               A1Z  =  0.00000E+00
+
+ Lattice vector u2 in m        A2X  =  0.00000E+00
+                               A2Y  =  1.60000E-02
+                               A2Z  =  0.00000E+00
+
+          Volume of all tetrahedra in m*m*m:   3.90144E-07
+
+ NOTE    48752: Automatic setting of FEM element order by region label
+
+          Surface of all triangles in m*m:     5.12000E-04
+
+
+                    DATA OF FEM BASIS FUNCTION ORDER
+
+ Number of first order tetrahedra:           0
+ Number of second order tetrahedra:        594
+
+
+                                DATA FOR MEMORY USAGE
+
+ Number of metallic triangles:                  262                                max. triangles:    MAXNDR    =      406
+ Number of magnetic conductor triangles:          0
+ Number of dielectric triangles:                  0
+ Number of aperture triangles:                    0
+ Number of RL-GO triangles:                       0
+ Number of windscreen triangles:                  0
+ Number of FEM surface triangles:               112
+ Number of FEM modal port triangles:              0
+ Number of metallic segments:                     0                                max. segments:     MAXNSEG   =        0
+ Number of combined MoM/MTL segments:             0
+ Number of dielectr./magnet. cuboids:             0                                max. cuboids:      MAXNQUA   =        0
+ Number of tetrahedra:                          594                                max. tetrahedra:   MAXNTETRA =      594
+ Number of edges in PO region:                    0                                max. edges:        MAXPOKA   =        0
+ Number of wedges in PO region:                   0                                max. wedges:       MAXPOKL   =        0
+ Number of Fock regions:                          0                                max. Fock regions: MAXFOGE   =        0
+ Number of UTD triangles:                         0
+ Number of polygonal surfaces:                    0                                max. surfaces:     MAXPOLYF  =        0
+                                                                                   max. corner pts.:  MAXPOLYP  =        0
+ Number of UTD cylinders:                         0
+
+ Number of metallic edges (MoM):                372  unknown:      372 (electr.)   max. edges:        MAXNKA    =      561
+                                                  0  unknown:        0 (magnet.)
+ Number of metallic edges (PO):                   0  unknown:        0 (electr.)
+                                                     unknown:        0 (magnet.)
+ Number of dielectric edges (MoM):                0  unknown:        0 (electr.)
+                                                  0                  0 (magnet.)
+ Number of dielectric edges (PO):                 0  unknown:        0 (electr.)
+                                                     unknown:        0 (magnet.)
+ Number of aperture edges (MoM):                  0  unknown:        0 (magnet.) 
+ Number of magnetic conductor edges (MoM):        0  unknown:        0 (magnet.)
+ Number of edges FEM/MoM surface:               189  unknown:      189 (electr.)
+                                                147                147 (magnet.)
+ Number of nodes between segments:                0  unknown:        0             max. nodes:        MAXNKNO   =        0
+ Number of connection points:                     0  unknown:        0             max. conn.:        MAXNV     =        0
+ Number of dielectric cuboids:                    0  unknown:        0             max. cuboids:      MAXNQUA   =        0
+ Number of magnetic cuboids:                      0  unknown:        0
+ Number of dielectric faces (VEP):                0  unknown:        0
+ Number of magnetic faces (VEP):                  0  unknown:        0
+
+ Number of basis functions for MoM:             372  unknown:      372             max. basisf.       MAXNZEILE =      372
+ Number of basis functions for PO:                0  unknown:        0             max. basisf.       MAXNKAPO  =        0
+
+ Number of degrees of freedom for FEM:                       2872 (second order elements)
+
+ read from input file:
+PS       0    0    3    1    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+CG      -1    0   -1    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00-1.000E+00-1.000E+00 0.000E+00 0.000E+00
+ read from input file:
+DI       1    0   -1    0    0 3.380E+00 0.000E+00 0.000E+00 0.000E+00 2.700E-03 1.790E+03 0.000E+00 0.000E+00
+ read from input file:
+DI       0    0   -1    0    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+03 0.000E+00 0.000E+00
+ read from input file:
+PP       1    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+LF       0    0    0    1    1 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00 1.000E-10 2.500E-14
+ read from input file:
+PW       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+NC       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+FR      19    0    0    0    0 6.800E+09 0.000E+00 8.600E+09 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ 
+ 
+      ==============
+      CONFIGURATION: StandardConfiguration1
+      ==============
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   4.40871E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.45238E-03   2.70000E-03   0.00000E+00   2.39802E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    6.80000E+09
+ Wavelength in m:               LAMBDA =  4.40871E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.42517E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =    92.38
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 9.31933E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+
+               DATA FOR STORAGE OF THE MATRIX
+
+ Storage using single precision
+
+ Memory requirement for MoM matrix: 576 rows * 708 columns = 407808 complex numbers
+ For the MoM matrix, a memory of 407808 complex numbers is used (i.e. 3.111 MByte)
+ Storing the matrix and solving the linear set of equations in main memory (storage scheme 1)
+
+ Coupling MoM-FEM is taken into account
+ Memory requirement for the FEM coupling: 665.883 kByte
+
+ Non-zero entries in sparse FEM matrix: 78892 complex numbers
+ Memory requirement for the FEM matrix: 935.738 kByte (sparse complete storage)
+
+
+     CPU time for calculation of the MoM matrix elements:      31.255 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.002 seconds
+     Run time for preconditioning:       0.002 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  3.36814E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.019 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.007 seconds
+     Run time for preconditioning:       0.007 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.847 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 23 iterations with a minimum residuum of  1.85794E-03
+
+     CPU time for solving the linear set of equations:       0.068 seconds
+     Run time for solving the linear set of equations:       0.069 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 |  1.2273E-02  3.0567E-03 -3.2659E-06  1.3173E-05  1.0000E+00 -9.3193E+02    9.2099E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    9.2099E-11 W
+
+          Total loss metal and layered dielectric:    9.2099E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  1.50529E-08   9.20990E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    1.49608E-08
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               9.2099E-11 W
+          Dielectric:                                 1.4961E-08 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    1.5053E-08 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   4.51224E-04 -160.64  8.60202E-06 -113.08  9.70075E-01   38.38  1.32142E-02   46.62
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   4.34482E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.50315E-03   2.70000E-03   0.00000E+00   2.36327E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    6.90000E+09
+ Wavelength in m:               LAMBDA =  4.34482E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.44613E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =    93.74
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 9.18302E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      32.727 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.002 seconds
+     Run time for preconditioning:       0.002 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  3.27961E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.032 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.007 seconds
+     Run time for preconditioning:       0.008 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.848 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 24 iterations with a minimum residuum of  1.90358E-03
+
+     CPU time for solving the linear set of equations:       0.075 seconds
+     Run time for solving the linear set of equations:       0.074 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 |  1.3622E-02  3.0170E-04 -3.1239E-07  1.4834E-05  1.0000E+00 -9.1830E+02    1.1008E-10   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    1.1008E-10 W
+
+          Total loss metal and layered dielectric:    1.1008E-10 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  1.79745E-08   1.10077E-10   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    1.78645E-08
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               1.1008E-10 W
+          Dielectric:                                 1.7864E-08 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    1.7975E-08 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   4.80088E-04 -172.31  1.62831E-05  -80.41  9.64023E-01   14.24  1.46756E-02   18.62
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   4.28275E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.55392E-03   2.70000E-03   0.00000E+00   2.32951E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.00000E+09
+ Wavelength in m:               LAMBDA =  4.28275E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.46709E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =    95.10
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 9.05059E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      38.858 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.002 seconds
+     Run time for preconditioning:       0.002 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  3.19501E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.034 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.009 seconds
+     Run time for preconditioning:       0.008 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.849 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 26 iterations with a minimum residuum of  1.84936E-03
+
+     CPU time for solving the linear set of equations:       0.072 seconds
+     Run time for solving the linear set of equations:       0.073 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 |  1.3646E-02 -3.1707E-03  3.5200E-06  1.5073E-05  1.0000E+00 -9.0506E+02    1.1980E-10   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    1.1980E-10 W
+
+          Total loss metal and layered dielectric:    1.1980E-10 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  2.00435E-08   1.19799E-10   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    1.99237E-08
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               1.1980E-10 W
+          Dielectric:                                 1.9924E-08 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    2.0043E-08 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   4.74411E-04  175.75  2.76118E-05  -16.69  9.59174E-01  -13.24  2.26857E-02  -28.93
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   4.22243E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.60469E-03   2.70000E-03   0.00000E+00   2.29670E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.10000E+09
+ Wavelength in m:               LAMBDA =  4.22243E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.48805E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =    96.46
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.92187E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      34.909 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.003 seconds
+     Run time for preconditioning:       0.003 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  3.11392E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.154 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.027 seconds
+     Run time for preconditioning:       0.027 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.850 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 27 iterations with a minimum residuum of  1.62086E-03
+
+     CPU time for solving the linear set of equations:       0.339 seconds
+     Run time for solving the linear set of equations:       0.339 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 |  1.2393E-02 -6.1223E-03  6.8777E-06  1.3883E-05  1.0000E+00 -8.9219E+02    1.2002E-10   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    1.2002E-10 W
+
+          Total loss metal and layered dielectric:    1.2002E-10 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  2.33623E-08   1.20019E-10   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    2.32423E-08
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               1.2002E-10 W
+          Dielectric:                                 2.3242E-08 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    2.3362E-08 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   5.92493E-04  158.69  2.74646E-04 -118.62  9.50675E-01  -38.57  5.88216E-02  120.95
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   4.16378E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.65546E-03   2.70000E-03   0.00000E+00   2.26480E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.20000E+09
+ Wavelength in m:               LAMBDA =  4.16378E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.50901E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =    97.82
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.79670E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      22.227 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.003 seconds
+     Run time for preconditioning:       0.003 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  3.03630E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.036 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.010 seconds
+     Run time for preconditioning:       0.010 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.851 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 21 iterations with a minimum residuum of  1.76678E-03
+
+     CPU time for solving the linear set of equations:       0.075 seconds
+     Run time for solving the linear set of equations:       0.075 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 |  9.7452E-03 -8.3648E-03  9.5216E-06  1.1067E-05  1.0000E+00 -8.7967E+02    1.0657E-10   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    1.0657E-10 W
+
+          Total loss metal and layered dielectric:    1.0657E-10 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  1.72741E-08   1.06574E-10   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    1.71675E-08
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               1.0657E-10 W
+          Dielectric:                                 1.7168E-08 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    1.7274E-08 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   4.68412E-04  145.77  1.32317E-04 -134.43  9.64912E-01  -65.30  1.67426E-02   61.13
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   4.10675E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.70623E-03   2.70000E-03   0.00000E+00   2.23377E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.30000E+09
+ Wavelength in m:               LAMBDA =  4.10675E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.52997E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =    99.18
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.67495E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      42.149 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.002 seconds
+     Run time for preconditioning:       0.003 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.96195E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.033 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.011 seconds
+     Run time for preconditioning:       0.011 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.852 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 21 iterations with a minimum residuum of  1.51622E-03
+
+     CPU time for solving the linear set of equations:       0.072 seconds
+     Run time for solving the linear set of equations:       0.072 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 |  7.0338E-03 -9.1712E-03  1.0581E-05  8.0960E-06  1.0000E+00 -8.6750E+02    8.8755E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    8.8755E-11 W
+
+          Total loss metal and layered dielectric:    8.8755E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  1.43337E-08   8.87545E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    1.42450E-08
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               8.8755E-11 W
+          Dielectric:                                 1.4245E-08 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    1.4334E-08 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   4.07228E-04  135.08  1.21756E-04 -141.82  9.70958E-01  -87.02  1.20412E-02   33.80
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   4.05125E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.75700E-03   2.70000E-03   0.00000E+00   2.20359E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.40000E+09
+ Wavelength in m:               LAMBDA =  4.05125E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.55093E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   100.54
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.55647E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      44.002 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.002 seconds
+     Run time for preconditioning:       0.003 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.89065E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.033 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.007 seconds
+     Run time for preconditioning:       0.007 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.853 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 20 iterations with a minimum residuum of  1.84253E-03
+
+     CPU time for solving the linear set of equations:       0.060 seconds
+     Run time for solving the linear set of equations:       0.060 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 |  4.7427E-03 -9.0818E-03  1.0620E-05  5.5304E-06  1.0000E+00 -8.5565E+02    7.1689E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    7.1689E-11 W
+
+          Total loss metal and layered dielectric:    7.1689E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  1.15998E-08   7.16889E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    1.15281E-08
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               7.1689E-11 W
+          Dielectric:                                 1.1528E-08 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    1.1600E-08 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   3.50714E-04  126.08  1.21541E-04 -147.66  9.76396E-01 -104.50  9.87266E-03   17.86
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.99723E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.80777E-03   2.70000E-03   0.00000E+00   2.17421E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.50000E+09
+ Wavelength in m:               LAMBDA =  3.99723E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.57188E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   101.89
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.44114E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      40.580 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.003 seconds
+     Run time for preconditioning:       0.002 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.82228E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.033 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.008 seconds
+     Run time for preconditioning:       0.008 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.854 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 20 iterations with a minimum residuum of  1.67620E-03
+
+     CPU time for solving the linear set of equations:       0.060 seconds
+     Run time for solving the linear set of equations:       0.061 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 |  2.9902E-03 -8.5390E-03  1.0120E-05  3.5305E-06  1.0000E+00 -8.4411E+02    5.7440E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    5.7440E-11 W
+
+          Total loss metal and layered dielectric:    5.7440E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  9.32981E-09   5.74402E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    9.27237E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               5.7440E-11 W
+          Dielectric:                                 9.2724E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    9.3298E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   2.99891E-04  118.99  1.21072E-04 -152.44  9.80968E-01 -118.40  8.44927E-03    6.73
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.94464E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.85854E-03   2.70000E-03   0.00000E+00   2.14560E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.60000E+09
+ Wavelength in m:               LAMBDA =  3.94464E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.59284E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   103.25
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.32882E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      27.970 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.002 seconds
+     Run time for preconditioning:       0.003 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.75677E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.032 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.007 seconds
+     Run time for preconditioning:       0.007 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.855 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 20 iterations with a minimum residuum of  1.55679E-03
+
+     CPU time for solving the linear set of equations:       0.066 seconds
+     Run time for solving the linear set of equations:       0.065 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 |  1.7053E-03 -7.8269E-03  9.3998E-06  2.0361E-06  1.0000E+00 -8.3288E+02    4.6251E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    4.6251E-11 W
+
+          Total loss metal and layered dielectric:    4.6251E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  7.55170E-09   4.62512E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    7.50545E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               4.6251E-11 W
+          Dielectric:                                 7.5054E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    7.5517E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   2.55872E-04  112.66  1.22549E-04 -156.59  9.84540E-01 -129.50  7.39062E-03   -1.75
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.89341E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.90931E-03   2.70000E-03   0.00000E+00   2.11773E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.70000E+09
+ Wavelength in m:               LAMBDA =  3.89341E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.61380E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   104.61
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.21941E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      17.336 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.002 seconds
+     Run time for preconditioning:       0.002 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.69383E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.039 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.007 seconds
+     Run time for preconditioning:       0.007 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.856 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 19 iterations with a minimum residuum of  1.95906E-03
+
+     CPU time for solving the linear set of equations:       0.065 seconds
+     Run time for solving the linear set of equations:       0.065 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 |  7.7069E-04 -7.0881E-03  8.6248E-06  9.2715E-07  1.0000E+00 -8.2194E+02    3.7623E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    3.7623E-11 W
+
+          Total loss metal and layered dielectric:    3.7623E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  6.18410E-09   3.76231E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    6.14648E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               3.7623E-11 W
+          Dielectric:                                 6.1465E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    6.1841E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   2.18027E-04  107.54  1.22738E-04 -160.12  9.87203E-01 -138.49  6.59822E-03   -8.05
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.84349E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.96008E-03   2.70000E-03   0.00000E+00   2.09058E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.80000E+09
+ Wavelength in m:               LAMBDA =  3.84349E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.63476E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   105.97
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.11278E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      17.173 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.003 seconds
+     Run time for preconditioning:       0.003 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.63342E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.032 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.007 seconds
+     Run time for preconditioning:       0.007 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.857 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 19 iterations with a minimum residuum of  1.89621E-03
+
+     CPU time for solving the linear set of equations:       0.068 seconds
+     Run time for solving the linear set of equations:       0.068 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 |  8.8247E-05 -6.3919E-03  7.8789E-06  9.9064E-08  1.0000E+00 -8.1128E+02    3.1043E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    3.1043E-11 W
+
+          Total loss metal and layered dielectric:    3.1043E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  5.14076E-09   3.10433E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    5.10971E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               3.1043E-11 W
+          Dielectric:                                 5.1097E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    5.1408E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   1.84772E-04  102.80  1.24063E-04 -162.99  9.89296E-01 -145.86  5.97801E-03  -13.17
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.79484E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  4.01085E-03   2.70000E-03   0.00000E+00   2.06412E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.90000E+09
+ Wavelength in m:               LAMBDA =  3.79484E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.65572E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   107.33
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.00884E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      18.035 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.003 seconds
+     Run time for preconditioning:       0.003 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.57547E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.032 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.007 seconds
+     Run time for preconditioning:       0.007 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.858 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 19 iterations with a minimum residuum of  1.87169E-03
+
+     CPU time for solving the linear set of equations:       0.065 seconds
+     Run time for solving the linear set of equations:       0.065 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 | -4.1892E-04 -5.7578E-03  7.1887E-06 -5.3204E-07  1.0000E+00 -8.0088E+02    2.5980E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    2.5980E-11 W
+
+          Total loss metal and layered dielectric:    2.5980E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  4.33702E-09   2.59801E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    4.31104E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               2.5980E-11 W
+          Dielectric:                                 4.3110E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    4.3370E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   1.56433E-04   98.40  1.25483E-04 -165.12  9.90910E-01 -152.03  5.49476E-03  -17.26
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.74741E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  4.06162E-03   2.70000E-03   0.00000E+00   2.03832E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    8.00000E+09
+ Wavelength in m:               LAMBDA =  3.74741E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.67668E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   108.69
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 7.90748E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      17.272 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.002 seconds
+     Run time for preconditioning:       0.002 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.51983E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.031 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.006 seconds
+     Run time for preconditioning:       0.006 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.859 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 19 iterations with a minimum residuum of  1.88285E-03
+
+     CPU time for solving the linear set of equations:       0.066 seconds
+     Run time for solving the linear set of equations:       0.066 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 | -8.0378E-04 -5.1886E-03  6.5604E-06 -1.0248E-06  1.0000E+00 -7.9075E+02    2.2044E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    2.2044E-11 W
+
+          Total loss metal and layered dielectric:    2.2044E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  3.71151E-09   2.20442E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    3.68947E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               2.2044E-11 W
+          Dielectric:                                 3.6895E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    3.7115E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   1.31124E-04   94.15  1.26656E-04 -167.09  9.92172E-01 -157.26  5.11527E-03  -20.55
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.70114E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  4.11239E-03   2.70000E-03   0.00000E+00   2.01315E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    8.10000E+09
+ Wavelength in m:               LAMBDA =  3.70114E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.69763E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   110.05
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 7.80861E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      18.446 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.003 seconds
+     Run time for preconditioning:       0.003 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.46638E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.033 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.007 seconds
+     Run time for preconditioning:       0.007 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.860 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 19 iterations with a minimum residuum of  1.93251E-03
+
+     CPU time for solving the linear set of equations:       0.065 seconds
+     Run time for solving the linear set of equations:       0.065 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 | -1.1026E-03 -4.6799E-03  5.9914E-06 -1.4197E-06  1.0000E+00 -7.8086E+02    1.8956E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    1.8956E-11 W
+
+          Total loss metal and layered dielectric:    1.8956E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  3.21920E-09   1.89564E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    3.20025E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               1.8956E-11 W
+          Dielectric:                                 3.2002E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    3.2192E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   1.09398E-04   89.75  1.27506E-04 -168.68  9.93173E-01 -161.79  4.81958E-03  -23.24
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.65601E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  4.16316E-03   2.70000E-03   0.00000E+00   1.98860E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    8.20000E+09
+ Wavelength in m:               LAMBDA =  3.65601E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.71859E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   111.40
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 7.71213E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      16.784 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.003 seconds
+     Run time for preconditioning:       0.003 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.41507E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.033 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.008 seconds
+     Run time for preconditioning:       0.008 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.861 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 20 iterations with a minimum residuum of  1.52349E-03
+
+     CPU time for solving the linear set of equations:       0.064 seconds
+     Run time for solving the linear set of equations:       0.064 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 | -1.3409E-03 -4.2245E-03  5.4755E-06 -1.7458E-06  1.0000E+00 -7.7121E+02    1.6515E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    1.6515E-11 W
+
+          Total loss metal and layered dielectric:    1.6515E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  2.82655E-09   1.65146E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    2.81004E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               1.6515E-11 W
+          Dielectric:                                 2.8100E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    2.8265E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   8.93042E-05   84.31  1.30177E-04 -170.03  9.93958E-01 -165.77  4.58389E-03  -25.57
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.61196E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  4.21393E-03   2.70000E-03   0.00000E+00   1.96464E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    8.30000E+09
+ Wavelength in m:               LAMBDA =  3.61196E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.73955E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   112.76
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 7.61797E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      16.476 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.003 seconds
+     Run time for preconditioning:       0.003 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.36580E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.031 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.008 seconds
+     Run time for preconditioning:       0.008 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.863 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 20 iterations with a minimum residuum of  1.77800E-03
+
+     CPU time for solving the linear set of equations:       0.069 seconds
+     Run time for solving the linear set of equations:       0.069 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 | -1.5348E-03 -3.8139E-03  5.0038E-06 -2.0213E-06  1.0000E+00 -7.6180E+02    1.4562E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    1.4562E-11 W
+
+          Total loss metal and layered dielectric:    1.4562E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  2.51084E-09   1.45617E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    2.49628E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               1.4562E-11 W
+          Dielectric:                                 2.4963E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    2.5108E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   7.16295E-05   77.99  1.31637E-04 -171.13  9.94587E-01 -169.31  4.41505E-03  -27.36
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.56896E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  4.26470E-03   2.70000E-03   0.00000E+00   1.94126E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    8.40000E+09
+ Wavelength in m:               LAMBDA =  3.56896E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.76051E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   114.12
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 7.52603E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      17.550 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.002 seconds
+     Run time for preconditioning:       0.003 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.31852E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.032 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.009 seconds
+     Run time for preconditioning:       0.009 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.864 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 21 iterations with a minimum residuum of  1.98501E-03
+
+     CPU time for solving the linear set of equations:       0.070 seconds
+     Run time for solving the linear set of equations:       0.071 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 | -1.6975E-03 -3.4418E-03  4.5702E-06 -2.2616E-06  1.0000E+00 -7.5260E+02    1.3001E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    1.3001E-11 W
+
+          Total loss metal and layered dielectric:    1.3001E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  2.25468E-09   1.30009E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    2.24168E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               1.3001E-11 W
+          Dielectric:                                 2.2417E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    2.2547E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   5.62866E-05   69.38  1.33883E-04 -172.13  9.95075E-01 -172.50  4.28060E-03  -29.05
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.52697E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  4.31547E-03   2.70000E-03   0.00000E+00   1.91842E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    8.50000E+09
+ Wavelength in m:               LAMBDA =  3.52697E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.78147E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   115.48
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 7.43624E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      16.128 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.002 seconds
+     Run time for preconditioning:       0.002 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.27309E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.031 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.007 seconds
+     Run time for preconditioning:       0.007 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.865 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 20 iterations with a minimum residuum of  1.77506E-03
+
+     CPU time for solving the linear set of equations:       0.058 seconds
+     Run time for solving the linear set of equations:       0.059 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 | -1.8381E-03 -3.1038E-03  4.1705E-06 -2.4774E-06  1.0000E+00 -7.4362E+02    1.1765E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    1.1765E-11 W
+
+          Total loss metal and layered dielectric:    1.1765E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  2.04738E-09   1.17654E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    2.03561E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               1.1765E-11 W
+          Dielectric:                                 2.0356E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    2.0474E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   4.32579E-05   56.90  1.36009E-04 -173.20  9.95632E-01 -175.40  4.09877E-03  -32.26
+
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 4.500E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+TR       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   3.48596E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  4.36624E-03   2.70000E-03   0.00000E+00   1.89611E-02   1.79000E+03   3.90144E-07  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    8.60000E+09
+ Wavelength in m:               LAMBDA =  3.48596E-02
+ Direction of incidence:        THETA =   45.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -7.07107E-01
+                                BETA0Z = -7.07107E-01
+ Wave number:                   BETA0  = ( 1.80243E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  7.07107E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  7.07107E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                         PHASE SHIFT ALONG THE PERIODIC LATTICE
+
+ Phase [deg] along first  lattice vector =     0.00
+ Phase [deg] along second lattice vector =   116.84
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR FEM LOADS
+
+ Name:                          PIN
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 7.34852E+02) Ohm (freq. dep.)
+ Attached to port:              diode
+ Start point of the port in m:  x =  0.00000E+00, y =  3.19000E-03, z =  0.00000E+00
+ End point of the port in m:    x =  0.00000E+00, y =  4.19000E-03, z =  0.00000E+00
+ Port length in m:              1.00000E-03
+
+     CPU time for calculation of the MoM matrix elements:      14.939 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.002 seconds
+     Run time for preconditioning:       0.002 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  2.22958E+03
+
+               Floating point performance for LU decomposition:
+                    Not determined since computation time too short
+
+     CPU time for calculation of the FEM matrix elements:       0.028 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:               556
+               Non-zero entries in preconditioning matrix:            5642
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                       25026
+               Memory usage for the preconditioning: 449.121 kByte
+
+     CPU time for preconditioning:       0.006 seconds
+     Run time for preconditioning:       0.006 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 12.865 MByte of memory has been allocated dynamically
+     (peak memory usage of 27.254 MByte so far)
+
+     Stopping after 17 iterations with a minimum residuum of  1.94421E-03
+
+     CPU time for solving the linear set of equations:       0.050 seconds
+     Run time for solving the linear set of equations:       0.049 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ FEM loads (by list index):
+                    PIN |      1 | -1.9600E-03 -2.7910E-03  3.7944E-06 -2.6723E-06  1.0000E+00 -7.3485E+02    1.0769E-11   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in FEM loads:                    1.0769E-11 W
+
+          Total loss metal and layered dielectric:    1.0769E-11 W
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  1.87680E-09   1.07692E-11   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    1.86603E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               1.0769E-11 W
+          Dielectric:                                 1.8660E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    1.8768E-09 W
+
+
+ Transmission/Reflection request with name: TRCoefficients1
+
+
+                              TRANSMISSION AND REFLECTION COEFFICIENTS
+
+                  LOCATION                      T_COPOL              T_CROSSPOL           R_COPOL              R_CROSSPOL
+       X/m          Y/m          Z/m          magn.     phase      magn.     phase      magn.     phase      magn.     phase
+   0.00000E+00  0.00000E+00  0.00000E+00   3.36016E-05   36.10  1.38242E-04 -174.04  9.95911E-01 -178.08  4.15949E-03  -31.60
+
+ read from buffer:
+EN       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                    SUMMARY OF REQUIRED TIMES IN SECONDS
+
+                                                   CPU-time       runtime
+ Reading and constructing the geometry                0.018         0.018
+ Checking the geometry                                0.004         0.004
+ Initialisation of the Green's function               0.099         0.098
+ Calculation of coupling for PO/Fock                  0.000         0.000
+ Transformation to equivalent sources                 0.001         0.000
+ Ray launching/tracing phase of RL-GO                 0.000         0.000
+ Ray tracing phase of faceted UTD                     0.000         0.000
+ Calculation of matrix elements                     485.557       485.556
+ Calculation of right-hand side vector                0.036         0.037
+ Preconditioning system of linear equations           0.211         0.213
+ Solution of the system of linear equations           1.527         1.529
+ Calculation of characteristic modes                  0.000         0.000
+ Write/Read solution coefficients (.str file)         0.116         0.115
+ Determination of surface currents                    0.000         0.000
+ Calculation of impedances/powers/losses              0.371         0.374
+ Calculation of averaged SAR values                   0.000         0.000
+ Calculation of power receiving antenna               0.000         0.000
+ Calculation of cable coupling                        0.000         0.000
+ Calculation of error estimates                       0.000         0.000
+ Calculation of electric near field                   0.000         0.000
+ Calculation of magnetic near field                   0.000         0.000
+ Calculation of far field                             0.000         0.000
+                                    other             0.275         0.271
+                                               ------------  ------------
+                                 total times:       488.215       488.215
+                       (total times in hours:         0.136         0.136)
+
+ Peak memory usage during the whole solution: 27.254 MByte
+
+Finished: 2026-11-06 01:10:25

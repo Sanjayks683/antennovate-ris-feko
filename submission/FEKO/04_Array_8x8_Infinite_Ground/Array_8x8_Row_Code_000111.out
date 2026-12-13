@@ -1,0 +1,1589 @@
+Altair Feko - FEKO Version 2026.1-8642 from 2026-05-10 [Release/2026.1.0 @adbd2788f295]
+          Altair Feko - PREFEKO Version 2026.1-8642 from 2026-05-10 [Release/2026.1.0 @adbd2788f295] [FEK: default 208; used 208] BINARY
+          CADFEKO version 2026.1-8642 from 2026-05-10
+          Unpublished work. Copyright 2026 Siemens
+          AMD(R) AOCL version AOCL-BLAS 5.2.0 Build 20260303 ; AOCL-LAPACK 5.2.0 Build 20260303, supports LAPACK 3.12.0
+Computer: PC WIN64 EM64T AOCL -- Slegion
+          Microsoft Windows 11  (Build 26300), Version 10.0.26300 x64 (SP 0.0)
+          AMD Ryzen 7 8845HS w/ Radeon 780M Graphics;  family 25 model 117 stepping 2 brand id 0; AVX-512 enabled processor
+          1 physical CPU with a total of 16 processors found (multi-core CPU with max. 8 cores per physical CPU)
+Threads:  OpenMP threading not used
+Date:     2026-11-06 02:03:41
+File:     ris_N8_000111
+Memory:   Limited to physical available memory of 31.112 GByte
+          Installed memory 31.307 GByte, thereof free 13.139 GByte on Slegion
+MD5 check:01C973FD0DA4E8455AFF6E2DEDC3CF3C
+MD5 total:FD4A1144ED558E4AFAAD8E686BF1B2B1
+Licence:  Student Edition
+
+ NOTE    33113: This is a Student Version of Feko
+ NOTE    35127: You are running a sequential version of Altair Feko, but it was detected that your machine has more than one core. For best performance, it would be recommended to run the parallel Feko Solver
+
+Spice Engine:  HyperSpice Version 2026.1-6449cb9a
+
+          Scaling of the geometry with factor  1.00000E-03
+
+          Surface of all triangles in m*m:     8.45583E-03
+
+
+                                DATA FOR MEMORY USAGE
+
+ Number of metallic triangles:                 9280                                max. triangles:    MAXNDR    =     9280
+ Number of magnetic conductor triangles:          0
+ Number of dielectric triangles:                  0
+ Number of aperture triangles:                    0
+ Number of RL-GO triangles:                       0
+ Number of windscreen triangles:                  0
+ Number of FEM surface triangles:                 0
+ Number of FEM modal port triangles:              0
+ Number of metallic segments:                     0                                max. segments:     MAXNSEG   =        0
+ Number of combined MoM/MTL segments:             0
+ Number of dielectr./magnet. cuboids:             0                                max. cuboids:      MAXNQUA   =        0
+ Number of tetrahedra:                            0                                max. tetrahedra:   MAXNTETRA =        0
+ Number of edges in PO region:                    0                                max. edges:        MAXPOKA   =        0
+ Number of wedges in PO region:                   0                                max. wedges:       MAXPOKL   =        0
+ Number of Fock regions:                          0                                max. Fock regions: MAXFOGE   =        0
+ Number of UTD triangles:                         0
+ Number of polygonal surfaces:                    0                                max. surfaces:     MAXPOLYF  =        0
+                                                                                   max. corner pts.:  MAXPOLYP  =        0
+ Number of UTD cylinders:                         0
+
+ Number of metallic edges (MoM):              12416  unknown:    12416 (electr.)   max. edges:        MAXNKA    =    12416
+                                                  0  unknown:        0 (magnet.)
+ Number of metallic edges (PO):                   0  unknown:        0 (electr.)
+                                                     unknown:        0 (magnet.)
+ Number of dielectric edges (MoM):                0  unknown:        0 (electr.)
+                                                  0                  0 (magnet.)
+ Number of dielectric edges (PO):                 0  unknown:        0 (electr.)
+                                                     unknown:        0 (magnet.)
+ Number of aperture edges (MoM):                  0  unknown:        0 (magnet.) 
+ Number of magnetic conductor edges (MoM):        0  unknown:        0 (magnet.)
+ Number of edges FEM/MoM surface:                 0  unknown:        0 (electr.)
+                                                  0                  0 (magnet.)
+ Number of nodes between segments:                0  unknown:        0             max. nodes:        MAXNKNO   =        0
+ Number of connection points:                     0  unknown:        0             max. conn.:        MAXNV     =        0
+ Number of dielectric cuboids:                    0  unknown:        0             max. cuboids:      MAXNQUA   =        0
+ Number of magnetic cuboids:                      0  unknown:        0
+ Number of dielectric faces (VEP):                0  unknown:        0
+ Number of magnetic faces (VEP):                  0  unknown:        0
+
+ Number of basis functions for MoM:           12416  unknown:    12416             max. basisf.       MAXNZEILE =    12416
+ Number of basis functions for PO:                0  unknown:        0             max. basisf.       MAXNKAPO  =        0
+
+ read from input file:
+PS       0    0    3    1    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+CG      -1    0   -1    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00-1.000E+00-1.000E+00 0.000E+00 0.000E+00
+ read from input file:
+DI       1    0   -1    0    0 3.380E+00 0.000E+00 0.000E+00 0.000E+00 2.700E-03 1.790E+03 0.000E+00 0.000E+00
+ read from input file:
+DI       0    0   -1    0    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+03 0.000E+00 0.000E+00
+ read from input file:
+GF      15    2    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+LE       0    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE       8    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      16    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      24    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      32    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      40    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      48    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      56    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE       1    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE       9    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      17    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      25    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      33    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      41    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      49    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      57    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE       2    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      10    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      18    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      26    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      34    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      42    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      50    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      58    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE       3    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      11    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      19    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      27    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      35    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      43    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      51    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      59    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE       4    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      12    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      20    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      28    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      36    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      44    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      52    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      60    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE       5    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      13    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      21    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      29    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      37    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      45    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      53    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      61    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE       6    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      14    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      22    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      30    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      38    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      46    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      54    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      62    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE       7    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      15    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      23    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      31    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      39    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      47    0    4    0    0 5.200E+00 1.000E-10 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      55    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+LE      63    0    4    0    0 1.000E+00 1.000E-10 2.500E-14 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+00
+ read from input file:
+PW       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+NC       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+FR       0    0    0    0    0 7.225E+09 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 0.000E+00 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+OF       1    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+FF       1   91    2    0    0 0.000E+00 9.000E+01 1.000E+00 1.800E+02 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ 
+ 
+      ==============
+      CONFIGURATION: StandardConfiguration1
+      ==============
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          incident
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.22500E+09
+ Wavelength in m:               LAMBDA =  4.14938E-02
+ Direction of incidence:        THETA =    0.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y =  0.00000E+00
+                                BETA0Z = -1.00000E+00
+ Wave number:                   BETA0  = ( 1.51425E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  1.00000E+00   ARG(E0Y) =   180.00
+                                |E0Z| =  0.00000E+00   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                         Multilayer dielectric substrate
+
+ Total number of layers:   3
+
+                         Data for the individual layers
+
+no.      height       z_max        z_min      relative      relative    conductivity    tan(delta)    tan(delta)  mass density
+          in m        in m         in m     permittivity  permeability     in S/m       (electric)    (magnetic)   in kg/m^3
+  0     infinity    +infinity  0.00000E+00   1.00000E+00   1.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   1.00000E+03
+  1  1.52400E-03  0.00000E+00 -1.52400E-03   3.38000E+00   1.00000E+00   3.66815E-03   2.70000E-03   0.00000E+00   1.79000E+03
+  2     infinity -1.52400E-03    -infinity   1.00000E+00   1.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   1.00000E+03
+        Conducting ground plane interfaces at
+                          z = -1.52400E-03 m  (PEC)
+
+     Allocated for the planar Green's function interpolation table (potentials): 24.495 kByte
+
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+                    DATA FOR EDGE LOADS
+
+ Name:                          pin_0_0
+ Load index:                    1
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_0_0
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_0_0.Face3                   cell_0_0.Face2                
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -138
+
+ Name:                          pin_0_1
+ Load index:                    2
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_0_1
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_0_1.Face35                  cell_0_1.Face34               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -1690
+
+ Name:                          pin_0_2
+ Load index:                    3
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_0_2
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_0_2.Face67                  cell_0_2.Face66               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -3242
+
+ Name:                          pin_0_3
+ Load index:                    4
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_0_3
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_0_3.Face99                  cell_0_3.Face98               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -4794
+
+ Name:                          pin_0_4
+ Load index:                    5
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_0_4
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_0_4.Face131                 cell_0_4.Face130              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -6346
+
+ Name:                          pin_0_5
+ Load index:                    6
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_0_5
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_0_5.Face163                 cell_0_5.Face162              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -7898
+
+ Name:                          pin_0_6
+ Load index:                    7
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_0_6
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_0_6.Face195                 cell_0_6.Face194              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -9450
+
+ Name:                          pin_0_7
+ Load index:                    8
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_0_7
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_0_7.Face227                 cell_0_7.Face226              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -11002
+
+ Name:                          pin_1_0
+ Load index:                    9
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_1_0
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_1_0.Face7                   cell_1_0.Face6                
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -332
+
+ Name:                          pin_1_1
+ Load index:                    10
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_1_1
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_1_1.Face39                  cell_1_1.Face38               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -1884
+
+ Name:                          pin_1_2
+ Load index:                    11
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_1_2
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_1_2.Face71                  cell_1_2.Face70               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -3436
+
+ Name:                          pin_1_3
+ Load index:                    12
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_1_3
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_1_3.Face103                 cell_1_3.Face102              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -4988
+
+ Name:                          pin_1_4
+ Load index:                    13
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_1_4
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_1_4.Face135                 cell_1_4.Face134              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -6540
+
+ Name:                          pin_1_5
+ Load index:                    14
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_1_5
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_1_5.Face167                 cell_1_5.Face166              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -8092
+
+ Name:                          pin_1_6
+ Load index:                    15
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_1_6
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_1_6.Face199                 cell_1_6.Face198              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -9644
+
+ Name:                          pin_1_7
+ Load index:                    16
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_1_7
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_1_7.Face231                 cell_1_7.Face230              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -11196
+
+ Name:                          pin_2_0
+ Load index:                    17
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_2_0
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_2_0.Face11                  cell_2_0.Face10               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -526
+
+ Name:                          pin_2_1
+ Load index:                    18
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_2_1
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_2_1.Face43                  cell_2_1.Face42               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -2078
+
+ Name:                          pin_2_2
+ Load index:                    19
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_2_2
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_2_2.Face75                  cell_2_2.Face74               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -3630
+
+ Name:                          pin_2_3
+ Load index:                    20
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_2_3
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_2_3.Face107                 cell_2_3.Face106              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -5182
+
+ Name:                          pin_2_4
+ Load index:                    21
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_2_4
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_2_4.Face139                 cell_2_4.Face138              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -6734
+
+ Name:                          pin_2_5
+ Load index:                    22
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_2_5
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_2_5.Face171                 cell_2_5.Face170              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -8286
+
+ Name:                          pin_2_6
+ Load index:                    23
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_2_6
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_2_6.Face203                 cell_2_6.Face202              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -9838
+
+ Name:                          pin_2_7
+ Load index:                    24
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_2_7
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_2_7.Face235                 cell_2_7.Face234              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -11390
+
+ Name:                          pin_3_0
+ Load index:                    25
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_3_0
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_3_0.Face15                  cell_3_0.Face14               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -720
+
+ Name:                          pin_3_1
+ Load index:                    26
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_3_1
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_3_1.Face47                  cell_3_1.Face46               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -2272
+
+ Name:                          pin_3_2
+ Load index:                    27
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_3_2
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_3_2.Face79                  cell_3_2.Face78               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -3824
+
+ Name:                          pin_3_3
+ Load index:                    28
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_3_3
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_3_3.Face111                 cell_3_3.Face110              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -5376
+
+ Name:                          pin_3_4
+ Load index:                    29
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_3_4
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_3_4.Face143                 cell_3_4.Face142              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -6928
+
+ Name:                          pin_3_5
+ Load index:                    30
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_3_5
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_3_5.Face175                 cell_3_5.Face174              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -8480
+
+ Name:                          pin_3_6
+ Load index:                    31
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_3_6
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_3_6.Face207                 cell_3_6.Face206              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -10032
+
+ Name:                          pin_3_7
+ Load index:                    32
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_3_7
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_3_7.Face239                 cell_3_7.Face238              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -11584
+
+ Name:                          pin_4_0
+ Load index:                    33
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_4_0
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_4_0.Face19                  cell_4_0.Face18               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -914
+
+ Name:                          pin_4_1
+ Load index:                    34
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_4_1
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_4_1.Face51                  cell_4_1.Face50               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -2466
+
+ Name:                          pin_4_2
+ Load index:                    35
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_4_2
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_4_2.Face83                  cell_4_2.Face82               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -4018
+
+ Name:                          pin_4_3
+ Load index:                    36
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_4_3
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_4_3.Face115                 cell_4_3.Face114              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -5570
+
+ Name:                          pin_4_4
+ Load index:                    37
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_4_4
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_4_4.Face147                 cell_4_4.Face146              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -7122
+
+ Name:                          pin_4_5
+ Load index:                    38
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_4_5
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_4_5.Face179                 cell_4_5.Face178              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -8674
+
+ Name:                          pin_4_6
+ Load index:                    39
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_4_6
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_4_6.Face211                 cell_4_6.Face210              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -10226
+
+ Name:                          pin_4_7
+ Load index:                    40
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_4_7
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_4_7.Face243                 cell_4_7.Face242              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -11778
+
+ Name:                          pin_5_0
+ Load index:                    41
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_5_0
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_5_0.Face23                  cell_5_0.Face22               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -1108
+
+ Name:                          pin_5_1
+ Load index:                    42
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_5_1
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_5_1.Face55                  cell_5_1.Face54               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -2660
+
+ Name:                          pin_5_2
+ Load index:                    43
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_5_2
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_5_2.Face87                  cell_5_2.Face86               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -4212
+
+ Name:                          pin_5_3
+ Load index:                    44
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_5_3
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_5_3.Face119                 cell_5_3.Face118              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -5764
+
+ Name:                          pin_5_4
+ Load index:                    45
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_5_4
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_5_4.Face151                 cell_5_4.Face150              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -7316
+
+ Name:                          pin_5_5
+ Load index:                    46
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_5_5
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_5_5.Face183                 cell_5_5.Face182              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -8868
+
+ Name:                          pin_5_6
+ Load index:                    47
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_5_6
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_5_6.Face215                 cell_5_6.Face214              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -10420
+
+ Name:                          pin_5_7
+ Load index:                    48
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_5_7
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_5_7.Face247                 cell_5_7.Face246              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -11972
+
+ Name:                          pin_6_0
+ Load index:                    49
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_6_0
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_6_0.Face27                  cell_6_0.Face26               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -1302
+
+ Name:                          pin_6_1
+ Load index:                    50
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_6_1
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_6_1.Face59                  cell_6_1.Face58               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -2854
+
+ Name:                          pin_6_2
+ Load index:                    51
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_6_2
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_6_2.Face91                  cell_6_2.Face90               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -4406
+
+ Name:                          pin_6_3
+ Load index:                    52
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_6_3
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_6_3.Face123                 cell_6_3.Face122              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -5958
+
+ Name:                          pin_6_4
+ Load index:                    53
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_6_4
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_6_4.Face155                 cell_6_4.Face154              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -7510
+
+ Name:                          pin_6_5
+ Load index:                    54
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_6_5
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_6_5.Face187                 cell_6_5.Face186              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -9062
+
+ Name:                          pin_6_6
+ Load index:                    55
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_6_6
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_6_6.Face219                 cell_6_6.Face218              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -10614
+
+ Name:                          pin_6_7
+ Load index:                    56
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_6_7
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_6_7.Face251                 cell_6_7.Face250              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -12166
+
+ Name:                          pin_7_0
+ Load index:                    57
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_7_0
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_7_0.Face31                  cell_7_0.Face30               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -1496
+
+ Name:                          pin_7_1
+ Load index:                    58
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_7_1
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_7_1.Face63                  cell_7_1.Face62               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -3048
+
+ Name:                          pin_7_2
+ Load index:                    59
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_7_2
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_7_2.Face95                  cell_7_2.Face94               
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -4600
+
+ Name:                          pin_7_3
+ Load index:                    60
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_7_3
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_7_3.Face127                 cell_7_3.Face126              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -6152
+
+ Name:                          pin_7_4
+ Load index:                    61
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_7_4
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_7_4.Face159                 cell_7_4.Face158              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -7704
+
+ Name:                          pin_7_5
+ Load index:                    62
+ Circuit type:                  Series RL circuit
+   Resistor value                 5.20000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+ Complex impedance:             ( 5.20000E+00 +j 4.53960E+00) Ohm (freq. dep.)
+ Attached to port:              d_7_5
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_7_5.Face191                 cell_7_5.Face190              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -9256
+
+ Name:                          pin_7_6
+ Load index:                    63
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_7_6
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_7_6.Face223                 cell_7_6.Face222              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -10808
+
+ Name:                          pin_7_7
+ Load index:                    64
+ Circuit type:                  Series RLC circuit
+   Resistor value                 1.00000E+00 Ohm
+   Inductor value                 1.00000E-10 H
+   Capacitor value                2.50000E-14 F
+ Complex impedance:             ( 1.00000E+00 -j 8.76595E+02) Ohm (freq. dep.)
+ Attached to port:              d_7_7
+ Port between triangle labels:
+   (negative faces)                 (positive faces)              
+   cell_7_7.Face255                 cell_7_7.Face254              
+ Port edge length in m:         5.00000E-04
+ Number of edges:               1
+ Indices of the edges:          -12360
+
+
+               DATA FOR STORAGE OF THE MATRIX
+
+ Storage using single precision
+
+ Memory requirement for MoM matrix: 12416 rows * 12416 columns = 154157056 complex numbers
+ For the MoM matrix, a memory of 154157056 complex numbers is used (i.e. 1.149 GByte)
+ Storing the matrix and solving the linear set of equations in main memory (storage scheme 1)
+
+     A total of 1.152 GByte of memory has been allocated dynamically
+     (peak memory usage of 1.152 GByte so far)
+
+
+     CPU time for calculation of the MoM matrix elements:    2270.620 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.803 seconds
+     Run time for preconditioning:       0.802 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  4.28587E+03
+
+               Floating point performance for LU decomposition:
+                            51.186 GFLOPS(SP) for CPU-time      99.737 seconds
+                            51.185 GFLOPS(SP) for run-time      99.738 seconds
+
+     CPU time for solving the linear set of equations:     104.260 seconds
+     Run time for solving the linear set of equations:     104.261 seconds
+
+
+
+                              RESULTS FOR LOADS
+
+              Load name | Index  |        Voltage (V)             Current (A)           Impedance (Ohm)     Power loss (W) | Circuit description
+                        |        |   real part  imag. part   real part  imag. part   real part  imag. part                 |
+ Edge loads (by list index):
+                pin_0_0 |      1 |  1.8148E-02  1.1039E-02 -1.2569E-05  2.0718E-05  1.0000E+00 -8.7660E+02    2.9360E-10   | Series RLC circuit
+                pin_0_1 |      2 |  1.0331E-02  9.5703E-03 -1.0904E-05  1.1797E-05  1.0000E+00 -8.7660E+02    1.2904E-10   | Series RLC circuit
+                pin_0_2 |      3 |  1.9367E-02  1.0207E-02 -1.1618E-05  2.2106E-05  1.0000E+00 -8.7660E+02    3.1184E-10   | Series RLC circuit
+                pin_0_3 |      4 |  5.1070E-04  3.1882E-04  8.6109E-05 -1.3862E-05  5.2000E+00  4.5396E+00    1.9778E-08   | Series RL circuit
+                pin_0_4 |      5 |  8.6764E-04  3.4538E-04  1.2759E-04 -4.4971E-05  5.2000E+00  4.5396E+00    4.7587E-08   | Series RL circuit
+                pin_0_5 |      6 |  6.1564E-04  2.3508E-04  8.9584E-05 -3.2999E-05  5.2000E+00  4.5396E+00    2.3697E-08   | Series RL circuit
+                pin_0_6 |      7 |  1.4773E-02  1.2539E-02 -1.4285E-05  1.6870E-05  1.0000E+00 -8.7660E+02    2.4433E-10   | Series RLC circuit
+                pin_0_7 |      8 |  1.5464E-02  8.0084E-03 -9.1157E-06  1.7651E-05  1.0000E+00 -8.7660E+02    1.9733E-10   | Series RLC circuit
+                pin_1_0 |      9 |  2.1570E-02  5.7464E-03 -6.5272E-06  2.4614E-05  1.0000E+00 -8.7660E+02    3.2423E-10   | Series RLC circuit
+                pin_1_1 |     10 |  9.9874E-03  7.0994E-03 -8.0858E-06  1.1403E-05  1.0000E+00 -8.7660E+02    9.7700E-11   | Series RLC circuit
+                pin_1_2 |     11 |  2.2952E-02  5.9823E-03 -6.7946E-06  2.6191E-05  1.0000E+00 -8.7660E+02    3.6607E-10   | Series RLC circuit
+                pin_1_3 |     12 |  4.1233E-04  2.9915E-04  7.3500E-05 -6.6369E-06  5.2000E+00  4.5396E+00    1.4160E-08   | Series RL circuit
+                pin_1_4 |     13 |  9.5687E-04  3.1451E-04  1.3439E-04 -5.6841E-05  5.2000E+00  4.5396E+00    5.5359E-08   | Series RL circuit
+                pin_1_5 |     14 |  5.5939E-04  1.9573E-04  7.9696E-05 -3.1935E-05  5.2000E+00  4.5396E+00    1.9165E-08   | Series RL circuit
+                pin_1_6 |     15 |  1.7501E-02  9.6056E-03 -1.0935E-05  1.9978E-05  1.0000E+00 -8.7660E+02    2.5934E-10   | Series RLC circuit
+                pin_1_7 |     16 |  1.6074E-02  3.0777E-03 -3.4900E-06  1.8341E-05  1.0000E+00 -8.7660E+02    1.7428E-10   | Series RLC circuit
+                pin_2_0 |     17 |  1.8817E-02  5.3262E-03 -6.0515E-06  2.1473E-05  1.0000E+00 -8.7660E+02    2.4886E-10   | Series RLC circuit
+                pin_2_1 |     18 |  7.7855E-03  9.7829E-03 -1.1150E-05  8.8943E-06  1.0000E+00 -8.7660E+02    1.0171E-10   | Series RLC circuit
+                pin_2_2 |     19 |  1.9954E-02  5.1866E-03 -5.8907E-06  2.2770E-05  1.0000E+00 -8.7660E+02    2.7658E-10   | Series RLC circuit
+                pin_2_3 |     20 |  4.1298E-04  3.6269E-04  7.9625E-05  2.3559E-07  5.2000E+00  4.5396E+00    1.6485E-08   | Series RL circuit
+                pin_2_4 |     21 |  1.0073E-03  2.7552E-04  1.3618E-04 -6.5902E-05  5.2000E+00  4.5396E+00    5.9510E-08   | Series RL circuit
+                pin_2_5 |     22 |  4.9367E-04  2.1871E-04  7.4713E-05 -2.3166E-05  5.2000E+00  4.5396E+00    1.5909E-08   | Series RL circuit
+                pin_2_6 |     23 |  1.6198E-02  1.0720E-02 -1.2208E-05  1.8492E-05  1.0000E+00 -8.7660E+02    2.4549E-10   | Series RLC circuit
+                pin_2_7 |     24 |  1.2694E-02  2.6959E-03 -3.0589E-06  1.4484E-05  1.0000E+00 -8.7660E+02    1.0957E-10   | Series RLC circuit
+                pin_3_0 |     25 |  1.9056E-02  5.1712E-03 -5.8744E-06  2.1746E-05  1.0000E+00 -8.7660E+02    2.5370E-10   | Series RLC circuit
+                pin_3_1 |     26 |  1.1296E-02  9.9872E-03 -1.1378E-05  1.2900E-05  1.0000E+00 -8.7660E+02    1.4793E-10   | Series RLC circuit
+                pin_3_2 |     27 |  1.9971E-02  4.0789E-03 -4.6271E-06  2.2788E-05  1.0000E+00 -8.7660E+02    2.7036E-10   | Series RLC circuit
+                pin_3_3 |     28 |  4.4980E-04  4.0505E-04  8.7679E-05  1.3503E-06  5.2000E+00  4.5396E+00    1.9992E-08   | Series RL circuit
+                pin_3_4 |     29 |  1.0020E-03  2.6648E-04  1.3474E-04 -6.6382E-05  5.2000E+00  4.5396E+00    5.8660E-08   | Series RL circuit
+                pin_3_5 |     30 |  4.4288E-04  1.9043E-04  6.6477E-05 -2.1412E-05  5.2000E+00  4.5396E+00    1.2682E-08   | Series RL circuit
+                pin_3_6 |     31 |  1.8913E-02  1.2019E-02 -1.3687E-05  2.1591E-05  1.0000E+00 -8.7660E+02    3.2675E-10   | Series RLC circuit
+                pin_3_7 |     32 |  1.3934E-02  2.1733E-03 -2.4611E-06  1.5899E-05  1.0000E+00 -8.7660E+02    1.2941E-10   | Series RLC circuit
+                pin_4_0 |     33 |  1.9143E-02  5.0468E-03 -5.7324E-06  2.1845E-05  1.0000E+00 -8.7660E+02    2.5502E-10   | Series RLC circuit
+                pin_4_1 |     34 |  1.1258E-02  9.9577E-03 -1.1345E-05  1.2855E-05  1.0000E+00 -8.7660E+02    1.4698E-10   | Series RLC circuit
+                pin_4_2 |     35 |  1.9952E-02  4.2313E-03 -4.8010E-06  2.2766E-05  1.0000E+00 -8.7660E+02    2.7067E-10   | Series RLC circuit
+                pin_4_3 |     36 |  4.5205E-04  4.0630E-04  8.8044E-05  1.2721E-06  5.2000E+00  4.5396E+00    2.0159E-08   | Series RL circuit
+                pin_4_4 |     37 |  9.9756E-04  2.6602E-04  1.3421E-04 -6.6010E-05  5.2000E+00  4.5396E+00    5.8162E-08   | Series RL circuit
+                pin_4_5 |     38 |  4.4642E-04  1.8764E-04  6.6597E-05 -2.2055E-05  5.2000E+00  4.5396E+00    1.2796E-08   | Series RL circuit
+                pin_4_6 |     39 |  1.8988E-02  1.1964E-02 -1.3623E-05  2.1677E-05  1.0000E+00 -8.7660E+02    3.2774E-10   | Series RLC circuit
+                pin_4_7 |     40 |  1.3804E-02  2.2231E-03 -2.5181E-06  1.5750E-05  1.0000E+00 -8.7660E+02    1.2720E-10   | Series RLC circuit
+                pin_5_0 |     41 |  1.8913E-02  5.3127E-03 -6.0360E-06  2.1582E-05  1.0000E+00 -8.7660E+02    2.5111E-10   | Series RLC circuit
+                pin_5_1 |     42 |  7.7064E-03  9.7567E-03 -1.1120E-05  8.8040E-06  1.0000E+00 -8.7660E+02    1.0058E-10   | Series RLC circuit
+                pin_5_2 |     43 |  1.9966E-02  5.2520E-03 -5.9654E-06  2.2784E-05  1.0000E+00 -8.7660E+02    2.7735E-10   | Series RLC circuit
+                pin_5_3 |     44 |  4.1588E-04  3.6026E-04  7.9710E-05 -3.0652E-07  5.2000E+00  4.5396E+00    1.6520E-08   | Series RL circuit
+                pin_5_4 |     45 |  1.0001E-03  2.7519E-04  1.3536E-04 -6.5250E-05  5.2000E+00  4.5396E+00    5.8709E-08   | Series RL circuit
+                pin_5_5 |     46 |  4.9985E-04  2.2121E-04  7.5625E-05 -2.3481E-05  5.2000E+00  4.5396E+00    1.6303E-08   | Series RL circuit
+                pin_5_6 |     47 |  1.6185E-02  1.0663E-02 -1.2142E-05  1.8478E-05  1.0000E+00 -8.7660E+02    2.4443E-10   | Series RLC circuit
+                pin_5_7 |     48 |  1.2640E-02  2.7591E-03 -3.1310E-06  1.4423E-05  1.0000E+00 -8.7660E+02    1.0892E-10   | Series RLC circuit
+                pin_6_0 |     49 |  2.1579E-02  5.8694E-03 -6.6676E-06  2.4624E-05  1.0000E+00 -8.7660E+02    3.2540E-10   | Series RLC circuit
+                pin_6_1 |     50 |  9.9634E-03  7.1200E-03 -8.1094E-06  1.1375E-05  1.0000E+00 -8.7660E+02    9.7580E-11   | Series RLC circuit
+                pin_6_2 |     51 |  2.2959E-02  5.8483E-03 -6.6418E-06  2.6199E-05  1.0000E+00 -8.7660E+02    3.6524E-10   | Series RLC circuit
+                pin_6_3 |     52 |  4.1492E-04  2.9774E-04  7.3648E-05 -7.0372E-06  5.2000E+00  4.5396E+00    1.4231E-08   | Series RL circuit
+                pin_6_4 |     53 |  9.5544E-04  3.1228E-04  1.3402E-04 -5.6949E-05  5.2000E+00  4.5396E+00    5.5134E-08   | Series RL circuit
+                pin_6_5 |     54 |  5.6038E-04  2.0326E-04  8.0522E-05 -3.1207E-05  5.2000E+00  4.5396E+00    1.9390E-08   | Series RL circuit
+                pin_6_6 |     55 |  1.7352E-02  9.5009E-03 -1.0816E-05  1.9808E-05  1.0000E+00 -8.7660E+02    2.5466E-10   | Series RLC circuit
+                pin_6_7 |     56 |  1.6213E-02  3.2032E-03 -3.6330E-06  1.8500E-05  1.0000E+00 -8.7660E+02    1.7772E-10   | Series RLC circuit
+                pin_7_0 |     57 |  1.8174E-02  1.1007E-02 -1.2533E-05  2.0747E-05  1.0000E+00 -8.7660E+02    2.9375E-10   | Series RLC circuit
+                pin_7_1 |     58 |  1.0403E-02  9.5672E-03 -1.0900E-05  1.1880E-05  1.0000E+00 -8.7660E+02    1.2998E-10   | Series RLC circuit
+                pin_7_2 |     59 |  1.9296E-02  1.0218E-02 -1.1631E-05  2.2026E-05  1.0000E+00 -8.7660E+02    3.1022E-10   | Series RLC circuit
+                pin_7_3 |     60 |  5.1344E-04  3.2793E-04  8.7277E-05 -1.3129E-05  5.2000E+00  4.5396E+00    2.0253E-08   | Series RL circuit
+                pin_7_4 |     61 |  8.7100E-04  3.3907E-04  1.2736E-04 -4.5980E-05  5.2000E+00  4.5396E+00    4.7670E-08   | Series RL circuit
+                pin_7_5 |     62 |  6.1270E-04  2.3539E-04  8.9293E-05 -3.2685E-05  5.2000E+00  4.5396E+00    2.3508E-08   | Series RL circuit
+                pin_7_6 |     63 |  1.4845E-02  1.2389E-02 -1.4114E-05  1.6951E-05  1.0000E+00 -8.7660E+02    2.4326E-10   | Series RLC circuit
+                pin_7_7 |     64 |  1.5400E-02  8.1595E-03 -9.2882E-06  1.7579E-05  1.0000E+00 -8.7660E+02    1.9764E-10   | Series RLC circuit
+
+
+                              POWER LOSS METAL AND LAYERED DIELECTRIC (in Watt)
+
+          Total loss in edge loads:                   7.3483E-07 W
+
+          Total loss metal and layered dielectric:    7.3483E-07 W
+
+ NOTE    55853: Losses in infinite substrate layers are not included in the reported losses or efficiency calculations
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               7.3483E-07 W
+          Dielectric:                                 0.0000E+00 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    7.3483E-07 W
+
+
+ Far field request with name: FarField1
+
+
+                     FAST METHOD FOR FAR FIELD CALCULATIONS
+
+                                    disabled
+
+
+      VALUES OF THE SCATTERED ELECTRIC FIELD STRENGTH IN THE FAR FIELD in V
+                    Factor e^(-j*Re{BETA}*R)/R not considered
+
+      LOCATION           ETHETA             EPHI           scattering cross section          POLARISATION
+   THETA    PHI      magn.    phase     magn.    phase        in m*m                     axial r. angle   direction
+    0.00   90.00   4.390E-01  -77.43  1.238E-02  150.68      2.42421E+00                 0.0210    -1.08   RIGHT 
+    1.00   90.00   4.359E-01  -78.40  1.227E-02  150.00      2.38968E+00                 0.0210    -1.07   RIGHT 
+    2.00   90.00   4.271E-01  -79.35  1.200E-02  149.45      2.29363E+00                 0.0211    -1.06   RIGHT 
+    3.00   90.00   4.126E-01  -80.30  1.159E-02  149.03      2.14144E+00                 0.0213    -1.05   RIGHT 
+    4.00   90.00   3.929E-01  -81.28  1.103E-02  148.72      1.94179E+00                 0.0215    -1.03   RIGHT 
+    5.00   90.00   3.683E-01  -82.32  1.033E-02  148.54      1.70600E+00                 0.0218    -1.01   RIGHT 
+    6.00   90.00   3.392E-01  -83.46  9.513E-03  148.50      1.44724E+00                 0.0221    -0.99   RIGHT 
+    7.00   90.00   3.063E-01  -84.76  8.587E-03  148.62      1.17960E+00                 0.0225    -0.96   RIGHT 
+    8.00   90.00   2.700E-01  -86.30  7.571E-03  148.93      9.17105E-01                 0.0230    -0.92   RIGHT 
+    9.00   90.00   2.313E-01  -88.26  6.482E-03  149.51      6.72820E-01                 0.0237    -0.86   RIGHT 
+   10.00   90.00   1.908E-01  -90.91  5.342E-03  150.50      4.58001E-01                 0.0246    -0.77   RIGHT 
+   11.00   90.00   1.496E-01  -94.84  4.171E-03  152.18      2.81446E-01                 0.0257    -0.62   RIGHT 
+   12.00   90.00   1.089E-01 -101.51  2.993E-03  155.29      1.49053E-01                 0.0268    -0.36   RIGHT 
+   13.00   90.00   7.112E-02 -115.16  1.841E-03  162.31      6.36077E-02                 0.0257     0.19   RIGHT 
+   14.00   90.00   4.443E-02 -149.06  8.160E-04 -171.85      2.48160E-02                 0.0071  -179.03   LINEAR
+   15.00   90.00   4.848E-02  159.14  7.686E-04  -81.93      2.95459E-02                 0.0139   179.56   LEFT  
+   16.00   90.00   7.581E-02  133.11  1.681E-03  -54.29      7.22611E-02                 0.0029   178.74   LINEAR
+   17.00   90.00   1.076E-01  122.38  2.630E-03  -46.77      1.45589E-01                 0.0046   178.62   LINEAR
+   18.00   90.00   1.384E-01  116.96  3.514E-03  -43.23      2.40972E-01                 0.0086   178.63   LINEAR
+   19.00   90.00   1.667E-01  113.80  4.310E-03  -41.05      3.49341E-01                 0.0110   178.66   RIGHT 
+   20.00   90.00   1.916E-01  111.79  5.005E-03  -39.44      4.61769E-01                 0.0126   178.69   RIGHT 
+   21.00   90.00   2.129E-01  110.47  5.594E-03  -38.11      5.70037E-01                 0.0137   178.72   RIGHT 
+   22.00   90.00   2.303E-01  109.59  6.074E-03  -36.90      6.67102E-01                 0.0145   178.74   RIGHT 
+   23.00   90.00   2.438E-01  109.05  6.443E-03  -35.75      7.47424E-01                 0.0152   178.76   RIGHT 
+   24.00   90.00   2.533E-01  108.76  6.704E-03  -34.58      8.07151E-01                 0.0158   178.78   RIGHT 
+   25.00   90.00   2.591E-01  108.69  6.861E-03  -33.37      8.44168E-01                 0.0163   178.80   RIGHT 
+   26.00   90.00   2.612E-01  108.82  6.920E-03  -32.08      8.58015E-01                 0.0167   178.82   RIGHT 
+   27.00   90.00   2.599E-01  109.13  6.888E-03  -30.68      8.49702E-01                 0.0171   178.84   RIGHT 
+   28.00   90.00   2.556E-01  109.65  6.774E-03  -29.15      8.21449E-01                 0.0175   178.86   RIGHT 
+   29.00   90.00   2.485E-01  110.36  6.588E-03  -27.47      7.76377E-01                 0.0178   178.87   RIGHT 
+   30.00   90.00   2.390E-01  111.30  6.341E-03  -25.59      7.18181E-01                 0.0181   178.89   RIGHT 
+   31.00   90.00   2.275E-01  112.49  6.043E-03  -23.50      6.50815E-01                 0.0184   178.91   RIGHT 
+   32.00   90.00   2.144E-01  113.97  5.707E-03  -21.14      5.78199E-01                 0.0188   178.92   RIGHT 
+   33.00   90.00   2.002E-01  115.77  5.343E-03  -18.49      5.03984E-01                 0.0191   178.93   RIGHT 
+   34.00   90.00   1.852E-01  117.97  4.962E-03  -15.49      4.31364E-01                 0.0194   178.94   RIGHT 
+   35.00   90.00   1.699E-01  120.62  4.575E-03  -12.09      3.62951E-01                 0.0198   178.95   RIGHT 
+   36.00   90.00   1.546E-01  123.83  4.192E-03   -8.23      3.00714E-01                 0.0201   178.96   RIGHT 
+   37.00   90.00   1.399E-01  127.68  3.821E-03   -3.87      2.45962E-01                 0.0204   178.96   RIGHT 
+   38.00   90.00   1.259E-01  132.28  3.472E-03    1.06      1.99386E-01                 0.0207   178.96   RIGHT 
+   39.00   90.00   1.132E-01  137.74  3.150E-03    6.58      1.61120E-01                 0.0209   178.95   RIGHT 
+   40.00   90.00   1.020E-01  144.11  2.860E-03   12.71      1.30838E-01                 0.0210   178.94   RIGHT 
+   41.00   90.00   9.261E-02  151.39  2.607E-03   19.41      1.07861E-01                 0.0209   178.92   RIGHT 
+   42.00   90.00   8.519E-02  159.42  2.390E-03   26.59      9.12600E-02                 0.0206   178.91   RIGHT 
+   43.00   90.00   7.974E-02  167.93  2.210E-03   34.12      7.99648E-02                 0.0200   178.90   RIGHT 
+   44.00   90.00   7.611E-02  176.51  2.062E-03   41.82      7.28542E-02                 0.0193   178.91   RIGHT 
+   45.00   90.00   7.399E-02 -175.25  1.941E-03   49.52      6.88344E-02                 0.0185   178.93   RIGHT 
+   46.00   90.00   7.294E-02 -167.66  1.840E-03   57.05      6.68984E-02                 0.0177   178.97   RIGHT 
+   47.00   90.00   7.254E-02 -160.88  1.754E-03   64.31      6.61692E-02                 0.0172   179.02   RIGHT 
+   48.00   90.00   7.241E-02 -154.95  1.677E-03   71.26      6.59246E-02                 0.0167   179.08   RIGHT 
+   49.00   90.00   7.224E-02 -149.80  1.604E-03   77.91      6.56074E-02                 0.0164   179.14   RIGHT 
+   50.00   90.00   7.181E-02 -145.33  1.532E-03   84.33      6.48235E-02                 0.0163   179.21   RIGHT 
+   51.00   90.00   7.098E-02 -141.43  1.459E-03   90.60      6.33296E-02                 0.0162   179.28   RIGHT 
+   52.00   90.00   6.967E-02 -137.96  1.384E-03   96.82      6.10141E-02                 0.0162   179.34   RIGHT 
+   53.00   90.00   6.785E-02 -134.83  1.309E-03  103.12      5.78746E-02                 0.0163    -0.59   RIGHT 
+   54.00   90.00   6.554E-02 -131.92  1.233E-03  109.62      5.39928E-02                 0.0165    -0.51   RIGHT 
+   55.00   90.00   6.276E-02 -129.15  1.160E-03  116.43      4.95101E-02                 0.0168    -0.44   RIGHT 
+   56.00   90.00   5.957E-02 -126.42  1.092E-03  123.64      4.46046E-02                 0.0172    -0.36   RIGHT 
+   57.00   90.00   5.604E-02 -123.64  1.031E-03  131.30      3.94715E-02                 0.0178    -0.27   RIGHT 
+   58.00   90.00   5.224E-02 -120.70  9.807E-04  139.40      3.43060E-02                 0.0185    -0.19   RIGHT 
+   59.00   90.00   4.827E-02 -117.49  9.426E-04  147.82      2.92904E-02                 0.0195    -0.09   RIGHT 
+   60.00   90.00   4.422E-02 -113.87  9.179E-04  156.38      2.45846E-02                 0.0208     0.01   RIGHT 
+   61.00   90.00   4.020E-02 -109.67  9.067E-04  164.82      2.03200E-02                 0.0225     0.10   RIGHT 
+   62.00   90.00   3.633E-02 -104.69  9.078E-04  172.88      1.65964E-02                 0.0248     0.19   RIGHT 
+   63.00   90.00   3.274E-02  -98.74  9.190E-04 -179.64      1.34808E-02                 0.0277     0.25   RIGHT 
+   64.00   90.00   2.958E-02  -91.59  9.375E-04 -172.88      1.10091E-02                 0.0313     0.28   RIGHT 
+   65.00   90.00   2.702E-02  -83.17  9.602E-04 -166.89      9.18803E-03                 0.0353     0.22   RIGHT 
+   66.00   90.00   2.521E-02  -73.59  9.844E-04 -161.63      7.99900E-03                 0.0390     0.08   RIGHT 
+   67.00   90.00   2.425E-02  -63.35  1.008E-03 -157.06      7.40186E-03                 0.0415    -0.15   RIGHT 
+   68.00   90.00   2.414E-02  -53.20  1.028E-03 -153.10      7.33910E-03                 0.0419    -0.42   RIGHT 
+   69.00   90.00   2.480E-02  -43.91  1.044E-03 -149.67      7.73978E-03                 0.0405    -0.66   RIGHT 
+   70.00   90.00   2.602E-02  -35.99  1.055E-03 -146.70      8.52330E-03                 0.0379    -0.82   RIGHT 
+   71.00   90.00   2.762E-02  -29.58  1.059E-03 -144.13      9.60263E-03                 0.0349    -0.91   RIGHT 
+   72.00   90.00   2.942E-02  -24.61  1.056E-03 -141.89      1.08871E-02                 0.0319    -0.94   RIGHT 
+   73.00   90.00   3.125E-02  -20.91  1.046E-03 -139.93      1.22845E-02                 0.0293    -0.93   RIGHT 
+   74.00   90.00   3.301E-02  -18.26  1.029E-03 -138.22      1.37031E-02                 0.0270    -0.89   RIGHT 
+   75.00   90.00   3.460E-02  -16.52  1.004E-03 -136.71      1.50527E-02                 0.0251    -0.84   RIGHT 
+   76.00   90.00   3.594E-02  -15.53  9.722E-04 -135.39      1.62458E-02                 0.0235    -0.77   RIGHT 
+   77.00   90.00   3.698E-02  -15.21  9.335E-04 -134.22      1.71984E-02                 0.0221    -0.70   RIGHT 
+   78.00   90.00   3.766E-02  -15.49  8.882E-04 -133.18      1.78318E-02                 0.0209    -0.63   RIGHT 
+   79.00   90.00   3.792E-02  -16.31  8.368E-04 -132.25      1.80738E-02                 0.0198    -0.55   RIGHT 
+   80.00   90.00   3.769E-02  -17.66  7.795E-04 -131.43      1.78622E-02                 0.0189    -0.48   RIGHT 
+   81.00   90.00   3.694E-02  -19.52  7.170E-04 -130.69      1.71499E-02                 0.0181    -0.40   RIGHT 
+   82.00   90.00   3.558E-02  -21.90  6.496E-04 -130.03      1.59127E-02                 0.0174    -0.33   RIGHT 
+   83.00   90.00   3.356E-02  -24.78  5.780E-04 -129.44      1.41600E-02                 0.0167    -0.25   RIGHT 
+   84.00   90.00   3.083E-02  -28.19  5.025E-04 -128.91      1.19489E-02                 0.0160    -0.17   RIGHT 
+   85.00   90.00   2.735E-02  -32.11  4.237E-04 -128.43      9.39910E-03                 0.0154    -0.10   RIGHT 
+   86.00   90.00   2.309E-02  -36.54  3.423E-04 -128.00      6.70223E-03                 0.0148    -0.02   RIGHT 
+   87.00   90.00   1.810E-02  -41.43  2.586E-04 -127.62      4.11954E-03                 0.0143     0.05   RIGHT 
+   88.00   90.00   1.248E-02  -46.74  1.733E-04 -127.28      1.95622E-03                 0.0137     0.13   RIGHT 
+   89.00   90.00   6.367E-03  -52.37  8.694E-05 -126.98      5.09563E-04                 0.0132     0.21   RIGHT 
+   90.00   90.00   0.000E+00    0.00  0.000E+00    0.00      0.00000E+00                 0.0000     0.00   UNDEF.
+    0.00  270.00   4.390E-01  102.57  1.238E-02  -29.32      2.42421E+00                 0.0210   178.92   RIGHT 
+    1.00  270.00   4.364E-01  103.58  1.233E-02  -28.51      2.39546E+00                 0.0210   178.91   RIGHT 
+    2.00  270.00   4.282E-01  104.65  1.213E-02  -27.53      2.30547E+00                 0.0210   178.91   RIGHT 
+    3.00  270.00   4.144E-01  105.82  1.179E-02  -26.37      2.15986E+00                 0.0211   178.90   RIGHT 
+    4.00  270.00   3.955E-01  107.10  1.131E-02  -25.00      1.96742E+00                 0.0212   178.90   RIGHT 
+    5.00  270.00   3.719E-01  108.56  1.071E-02  -23.36      1.73946E+00                 0.0214   178.90   RIGHT 
+    6.00  270.00   3.441E-01  110.25  9.996E-03  -21.40      1.48896E+00                 0.0217   178.89   RIGHT 
+    7.00  270.00   3.127E-01  112.26  9.195E-03  -19.01      1.22966E+00                 0.0221   178.89   RIGHT 
+    8.00  270.00   2.784E-01  114.74  8.326E-03  -16.08      9.75102E-01                 0.0226   178.88   RIGHT 
+    9.00  270.00   2.422E-01  117.90  7.413E-03  -12.40      7.37732E-01                 0.0233   178.87   RIGHT 
+   10.00  270.00   2.049E-01  122.13  6.486E-03   -7.69      5.28132E-01                 0.0243   178.84   RIGHT 
+   11.00  270.00   1.678E-01  128.10  5.578E-03   -1.53      3.54421E-01                 0.0256   178.78   RIGHT 
+   12.00  270.00   1.328E-01  137.07  4.732E-03    6.70      2.21868E-01                 0.0271   178.68   RIGHT 
+   13.00  270.00   1.027E-01  151.31  4.005E-03   17.77      1.32751E-01                 0.0282   178.46   RIGHT 
+   14.00  270.00   8.286E-02  173.54  3.467E-03   32.24      8.64249E-02                 0.0261   178.13   RIGHT 
+   15.00  270.00   7.953E-02 -158.71  3.187E-03   49.51      7.96160E-02                 0.0189   177.98   RIGHT 
+   16.00  270.00   9.216E-02 -135.37  3.188E-03   67.15      1.06869E-01                 0.0132   178.17   RIGHT 
+   17.00  270.00   1.132E-01 -120.21  3.412E-03   82.45      1.61119E-01                 0.0116    -1.59   RIGHT 
+   18.00  270.00   1.365E-01 -110.76  3.766E-03   94.37      2.34331E-01                 0.0117    -1.43   RIGHT 
+   19.00  270.00   1.591E-01 -104.58  4.163E-03  103.34      3.18144E-01                 0.0122    -1.32   RIGHT 
+   20.00  270.00   1.793E-01 -100.30  4.546E-03  110.13      4.04473E-01                 0.0128    -1.25   RIGHT 
+   21.00  270.00   1.966E-01  -97.19  4.880E-03  115.39      4.86031E-01                 0.0134    -1.20   RIGHT 
+   22.00  270.00   2.104E-01  -94.84  5.146E-03  119.59      5.56737E-01                 0.0138    -1.16   RIGHT 
+   23.00  270.00   2.206E-01  -93.04  5.331E-03  123.04      6.11983E-01                 0.0142    -1.12   RIGHT 
+   24.00  270.00   2.272E-01  -91.62  5.432E-03  125.96      6.48771E-01                 0.0146    -1.09   RIGHT 
+   25.00  270.00   2.301E-01  -90.51  5.449E-03  128.48      6.65716E-01                 0.0149    -1.05   RIGHT 
+   26.00  270.00   2.296E-01  -89.66  5.383E-03  130.72      6.62934E-01                 0.0152    -1.02   RIGHT 
+   27.00  270.00   2.259E-01  -89.02  5.239E-03  132.72      6.41835E-01                 0.0154    -0.99   RIGHT 
+   28.00  270.00   2.193E-01  -88.58  5.025E-03  134.56      6.04853E-01                 0.0157    -0.96   RIGHT 
+   29.00  270.00   2.101E-01  -88.35  4.749E-03  136.26      5.55147E-01                 0.0159    -0.92   RIGHT 
+   30.00  270.00   1.987E-01  -88.33  4.418E-03  137.85      4.96285E-01                 0.0160    -0.88   RIGHT 
+   31.00  270.00   1.854E-01  -88.54  4.043E-03  139.34      4.31951E-01                 0.0162    -0.84   RIGHT 
+   32.00  270.00   1.705E-01  -89.03  3.632E-03  140.75      3.65686E-01                 0.0163    -0.79   RIGHT 
+   33.00  270.00   1.547E-01  -89.86  3.195E-03  142.08      3.00680E-01                 0.0163    -0.73   RIGHT 
+   34.00  270.00   1.381E-01  -91.12  2.741E-03  143.31      2.39616E-01                 0.0161    -0.66   RIGHT 
+   35.00  270.00   1.212E-01  -92.97  2.279E-03  144.42      1.84579E-01                 0.0158    -0.58   RIGHT 
+   36.00  270.00   1.044E-01  -95.64  1.816E-03  145.33      1.37017E-01                 0.0152    -0.48   RIGHT 
+   37.00  270.00   8.819E-02  -99.48  1.360E-03  145.87      9.77542E-02                 0.0140    -0.37   RIGHT 
+   38.00  270.00   7.303E-02 -105.08  9.180E-04  145.57      6.70370E-02                 0.0119    -0.24   RIGHT 
+   39.00  270.00   5.958E-02 -113.29  4.971E-04  142.37      4.46178E-02                 0.0081    -0.12   LINEAR
+   40.00  270.00   4.874E-02 -125.27  1.247E-04  109.16      2.98525E-02                 0.0021    -0.09   LINEAR
+   41.00  270.00   4.166E-02 -141.60  2.986E-04   -7.22      2.18069E-02                 0.0051   179.71   LINEAR
+   42.00  270.00   3.925E-02 -160.53  6.347E-04  -14.83      1.93624E-02                 0.0091   179.23   LINEAR
+   43.00  270.00   4.117E-02 -177.91  9.434E-04  -15.86      2.13148E-02                 0.0071   178.75   LINEAR
+   44.00  270.00   4.587E-02  168.93  1.219E-03  -15.44      2.64586E-02                 0.0020   178.48   LINEAR
+   45.00  270.00   5.173E-02  159.85  1.461E-03  -14.45      3.36569E-02                 0.0028   178.39   LINEAR
+   46.00  270.00   5.771E-02  153.74  1.669E-03  -13.17      4.18920E-02                 0.0065   178.39   LINEAR
+   47.00  270.00   6.324E-02  149.62  1.843E-03  -11.69      5.03003E-02                 0.0093   178.42   LINEAR
+   48.00  270.00   6.802E-02  146.85  1.984E-03  -10.08      5.81897E-02                 0.0114   178.46   RIGHT 
+   49.00  270.00   7.191E-02  145.02  2.094E-03   -8.35      6.50439E-02                 0.0130   178.51   RIGHT 
+   50.00  270.00   7.488E-02  143.86  2.174E-03   -6.51      7.05150E-02                 0.0143   178.55   RIGHT 
+   51.00  270.00   7.692E-02  143.21  2.228E-03   -4.58      7.44082E-02                 0.0154   178.60   RIGHT 
+   52.00  270.00   7.807E-02  142.96  2.256E-03   -2.55      7.66603E-02                 0.0164   178.64   RIGHT 
+   53.00  270.00   7.841E-02  143.03  2.262E-03   -0.42      7.73153E-02                 0.0172   178.67   RIGHT 
+   54.00  270.00   7.799E-02  143.38  2.249E-03    1.80      7.64996E-02                 0.0179   178.71   RIGHT 
+   55.00  270.00   7.691E-02  143.98  2.217E-03    4.12      7.43970E-02                 0.0186   178.74   RIGHT 
+   56.00  270.00   7.526E-02  144.79  2.171E-03    6.55      7.12269E-02                 0.0192   178.77   RIGHT 
+   57.00  270.00   7.311E-02  145.83  2.113E-03    9.09      6.72247E-02                 0.0198   178.79   RIGHT 
+   58.00  270.00   7.057E-02  147.07  2.045E-03   11.75      6.26260E-02                 0.0204   178.82   RIGHT 
+   59.00  270.00   6.771E-02  148.53  1.969E-03   14.53      5.76541E-02                 0.0209   178.84   RIGHT 
+   60.00  270.00   6.462E-02  150.21  1.887E-03   17.43      5.25112E-02                 0.0214   178.86   RIGHT 
+   61.00  270.00   6.137E-02  152.12  1.801E-03   20.46      4.73728E-02                 0.0219   178.88   RIGHT 
+   62.00  270.00   5.805E-02  154.27  1.714E-03   23.62      4.23841E-02                 0.0224   178.90   RIGHT 
+   63.00  270.00   5.472E-02  156.67  1.625E-03   26.91      3.76594E-02                 0.0228   178.91   RIGHT 
+   64.00  270.00   5.144E-02  159.35  1.538E-03   30.33      3.32832E-02                 0.0232   178.92   RIGHT 
+   65.00  270.00   4.827E-02  162.30  1.452E-03   33.87      2.93120E-02                 0.0236   178.93   RIGHT 
+   66.00  270.00   4.527E-02  165.55  1.369E-03   37.53      2.57774E-02                 0.0238   178.93   RIGHT 
+   67.00  270.00   4.247E-02  169.08  1.289E-03   41.28      2.26896E-02                 0.0240   178.93   RIGHT 
+   68.00  270.00   3.992E-02  172.87  1.212E-03   45.11      2.00410E-02                 0.0240   178.93   RIGHT 
+   69.00  270.00   3.763E-02  176.89  1.140E-03   48.99      1.78098E-02                 0.0239   178.93   RIGHT 
+   70.00  270.00   3.563E-02 -178.92  1.071E-03   52.91      1.59631E-02                 0.0236   178.93   RIGHT 
+   71.00  270.00   3.391E-02 -174.64  1.007E-03   56.82      1.44603E-02                 0.0232   178.94   RIGHT 
+   72.00  270.00   3.246E-02 -170.37  9.456E-04   60.70      1.32552E-02                 0.0227   178.95   RIGHT 
+   73.00  270.00   3.127E-02 -166.24  8.876E-04   64.51      1.22988E-02                 0.0220   178.97   RIGHT 
+   74.00  270.00   3.029E-02 -162.35  8.323E-04   68.23      1.15402E-02                 0.0212   179.00   RIGHT 
+   75.00  270.00   2.948E-02 -158.82  7.792E-04   71.81      1.09287E-02                 0.0204   179.04   RIGHT 
+   76.00  270.00   2.878E-02 -155.74  7.277E-04   75.23      1.04146E-02                 0.0196   179.09   RIGHT 
+   77.00  270.00   2.813E-02 -153.20  6.774E-04   78.48      9.94992E-03                 0.0189   179.14   RIGHT 
+   78.00  270.00   2.747E-02 -151.23  6.277E-04   81.53      9.48949E-03                 0.0182   179.21   RIGHT 
+   79.00  270.00   2.674E-02 -149.90  5.783E-04   84.38      8.99176E-03                 0.0176   179.28   RIGHT 
+   80.00  270.00   2.588E-02 -149.23  5.288E-04   87.00      8.42013E-03                 0.0170   179.35   RIGHT 
+   81.00  270.00   2.482E-02 -149.25  4.789E-04   89.39      7.74494E-03                 0.0165   179.42   RIGHT 
+   82.00  270.00   2.351E-02 -149.96  4.284E-04   91.56      6.94630E-03                 0.0160   179.50   RIGHT 
+   83.00  270.00   2.188E-02 -151.39  3.772E-04   93.49      6.01822E-03                 0.0156   179.58   RIGHT 
+   84.00  270.00   1.989E-02 -153.53  3.252E-04   95.19      4.97366E-03                 0.0152   179.66   RIGHT 
+   85.00  270.00   1.750E-02 -156.40  2.725E-04   96.66      3.84987E-03                 0.0149   179.74   RIGHT 
+   86.00  270.00   1.469E-02 -159.97  2.190E-04   97.91      2.71207E-03                 0.0146   179.82   RIGHT 
+   87.00  270.00   1.147E-02 -164.21  1.648E-04   98.93      1.65228E-03                 0.0143   179.90   RIGHT 
+   88.00  270.00   7.877E-03 -169.04  1.102E-04   99.72      7.79901E-04                 0.0140   179.98   RIGHT 
+   89.00  270.00   4.013E-03 -174.39  5.519E-05  100.30      2.02443E-04                 0.0137  -179.94   RIGHT 
+   90.00  270.00   0.000E+00    0.00  0.000E+00    0.00      0.00000E+00                 0.0000     0.00   UNDEF.
+
+   Integration of the normal component of the Poynting vector in the angular
+   grid DTHETA =    1.00 deg. and DPHI =  180.00 deg. (182 sample points)
+     angular range THETA        angular range PHI       radiated power
+    -0.50 ..  90.50 deg.       0.00 .. 360.00 deg.     8.57165E-05 Watt
+     0.00 ..  90.00 deg.      90.00 .. 270.00 deg.     4.28583E-05 Watt
+   Polarisation dependent radiated power:
+        horizontal polarisation:    2.92605E-08 Watt (  0.07 %)
+        vertical polarisation:      4.28290E-05 Watt ( 99.93 %)
+        S polarisation:             2.22122E-05 Watt ( 51.83 %)
+        Z polarisation:             2.06461E-05 Watt ( 48.17 %)
+        left hand circular pol.:    2.06745E-05 Watt ( 48.24 %)
+        right hand circular pol.:   2.21837E-05 Watt ( 51.76 %)
+
+ read from buffer:
+EN       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                    SUMMARY OF REQUIRED TIMES IN SECONDS
+
+                                                   CPU-time       runtime
+ Reading and constructing the geometry                0.104         0.104
+ Checking the geometry                                0.068         0.069
+ Initialisation of the Green's function               0.069         0.068
+ Calculation of coupling for PO/Fock                  0.000         0.000
+ Transformation to equivalent sources                 0.000         0.000
+ Ray launching/tracing phase of RL-GO                 0.000         0.000
+ Ray tracing phase of faceted UTD                     0.000         0.000
+ Calculation of matrix elements                    2270.620      2270.621
+ Calculation of right-hand side vector                0.197         0.197
+ Preconditioning system of linear equations           0.803         0.802
+ Solution of the system of linear equations         104.260       104.261
+ Calculation of characteristic modes                  0.000         0.000
+ Write/Read solution coefficients (.str file)         0.023         0.022
+ Determination of surface currents                    0.000         0.000
+ Calculation of impedances/powers/losses              0.028         0.028
+ Calculation of averaged SAR values                   0.000         0.000
+ Calculation of power receiving antenna               0.000         0.000
+ Calculation of cable coupling                        0.000         0.000
+ Calculation of error estimates                       0.000         0.000
+ Calculation of electric near field                   0.000         0.000
+ Calculation of magnetic near field                   0.000         0.000
+ Calculation of far field                             5.490         5.490
+                                    other             0.238         0.238
+                                               ------------  ------------
+                                 total times:      2381.900      2381.900
+                       (total times in hours:         0.662         0.662)
+
+ Peak memory usage during the whole solution: 1.153 GByte
+
+Finished: 2026-11-06 02:43:23

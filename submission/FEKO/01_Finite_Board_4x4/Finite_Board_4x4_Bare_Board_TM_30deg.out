@@ -1,0 +1,493 @@
+Altair Feko - FEKO Version 2026.1-8642 from 2026-05-10 [Release/2026.1.0 @adbd2788f295]
+          Altair Feko - PREFEKO Version 2026.1-8642 from 2026-05-10 [Release/2026.1.0 @adbd2788f295] [FEK: default 208; used 208] BINARY
+          CADFEKO version 2026.1-8642 from 2026-05-10
+          Unpublished work. Copyright 2026 Siemens
+          AMD(R) AOCL version AOCL-BLAS 5.2.0 Build 20260303 ; AOCL-LAPACK 5.2.0 Build 20260303, supports LAPACK 3.12.0
+Computer: PC WIN64 EM64T AOCL -- Slegion
+          Microsoft Windows 11  (Build 26300), Version 10.0.26300 x64 (SP 0.0)
+          AMD Ryzen 7 8845HS w/ Radeon 780M Graphics;  family 25 model 117 stepping 2 brand id 0; AVX-512 enabled processor
+          1 physical CPU with a total of 16 processors found (multi-core CPU with max. 8 cores per physical CPU)
+Threads:  OpenMP threading not used
+Date:     2026-12-03 16:55:27
+File:     bare4_t30
+Memory:   Limited to physical available memory of 31.112 GByte
+          Installed memory 31.307 GByte, thereof free 7.478 GByte on Slegion
+MD5 check:0233916B6DAC9960B73CE8C8C15B45D7
+MD5 total:E3D94C84ACA4E6D3E9AC57573A912C11
+Licence:  Student Edition
+
+ NOTE    33113: This is a Student Version of Feko
+ NOTE    35127: You are running a sequential version of Altair Feko, but it was detected that your machine has more than one core. For best performance, it would be recommended to run the parallel Feko Solver
+
+Spice Engine:  HyperSpice Version 2026.1-6449cb9a
+
+          Scaling of the geometry with factor  1.00000E-03
+
+          Volume of all tetrahedra in m*m*m:   6.24230E-06
+
+ NOTE    48752: Automatic setting of FEM element order by region label
+
+          Surface of all triangles in m*m:     8.58214E-03
+
+
+                    DATA OF FEM BASIS FUNCTION ORDER
+
+ Number of first order tetrahedra:           0
+ Number of second order tetrahedra:       3252
+
+
+                                DATA FOR MEMORY USAGE
+
+ Number of metallic triangles:                 1058                                max. triangles:    MAXNDR    =     2300
+ Number of magnetic conductor triangles:          0
+ Number of dielectric triangles:                  0
+ Number of aperture triangles:                    0
+ Number of RL-GO triangles:                       0
+ Number of windscreen triangles:                  0
+ Number of FEM surface triangles:              1242
+ Number of FEM modal port triangles:              0
+ Number of metallic segments:                     0                                max. segments:     MAXNSEG   =        0
+ Number of combined MoM/MTL segments:             0
+ Number of dielectr./magnet. cuboids:             0                                max. cuboids:      MAXNQUA   =        0
+ Number of tetrahedra:                         3252                                max. tetrahedra:   MAXNTETRA =     3252
+ Number of edges in PO region:                    0                                max. edges:        MAXPOKA   =        0
+ Number of wedges in PO region:                   0                                max. wedges:       MAXPOKL   =        0
+ Number of Fock regions:                          0                                max. Fock regions: MAXFOGE   =        0
+ Number of UTD triangles:                         0
+ Number of polygonal surfaces:                    0                                max. surfaces:     MAXPOLYF  =        0
+                                                                                   max. corner pts.:  MAXPOLYP  =        0
+ Number of UTD cylinders:                         0
+
+ Number of metallic edges (MoM):               1541  unknown:     1541 (electr.)   max. edges:        MAXNKA    =     3450
+                                                  0  unknown:        0 (magnet.)
+ Number of metallic edges (PO):                   0  unknown:        0 (electr.)
+                                                     unknown:        0 (magnet.)
+ Number of dielectric edges (MoM):                0  unknown:        0 (electr.)
+                                                  0                  0 (magnet.)
+ Number of dielectric edges (PO):                 0  unknown:        0 (electr.)
+                                                     unknown:        0 (magnet.)
+ Number of aperture edges (MoM):                  0  unknown:        0 (magnet.) 
+ Number of magnetic conductor edges (MoM):        0  unknown:        0 (magnet.)
+ Number of edges FEM/MoM surface:              1909  unknown:     1909 (electr.)
+                                               1817               1817 (magnet.)
+ Number of nodes between segments:                0  unknown:        0             max. nodes:        MAXNKNO   =        0
+ Number of connection points:                     0  unknown:        0             max. conn.:        MAXNV     =        0
+ Number of dielectric cuboids:                    0  unknown:        0             max. cuboids:      MAXNQUA   =        0
+ Number of magnetic cuboids:                      0  unknown:        0
+ Number of dielectric faces (VEP):                0  unknown:        0
+ Number of magnetic faces (VEP):                  0  unknown:        0
+
+ Number of basis functions for MoM:            1541  unknown:     1541             max. basisf.       MAXNZEILE =     1541
+ Number of basis functions for PO:                0  unknown:        0             max. basisf.       MAXNKAPO  =        0
+
+ Number of degrees of freedom for FEM:                      16731 (second order elements)
+
+ read from input file:
+PS       0    0    3    1    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+CG      -1    0   -1    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00-1.000E+00-1.000E+00 0.000E+00 0.000E+00
+ read from input file:
+DI       1    0   -1    0    0 3.380E+00 0.000E+00 0.000E+00 0.000E+00 2.700E-03 1.790E+03 0.000E+00 0.000E+00
+ read from input file:
+DI       0    0   -1    0    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+03 0.000E+00 0.000E+00
+ read from input file:
+PW       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+NC       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+FR       0    0    0    0    0 7.225E+09 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+A0       0    0    1    1    1 1.000E+00 0.000E+00 3.000E+01 9.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+OF       1    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from buffer:
+FF       1   91    2    0    0 0.000E+00 9.000E+01 1.000E+00 1.800E+02 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ 
+ 
+      ==============
+      CONFIGURATION: StandardConfiguration1
+      ==============
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   4.14938E-02   1.00000E+03    infinite    Free space
+    1      3.38000      1.00000  3.66815E-03   2.70000E-03   0.00000E+00   2.25696E-02   1.79000E+03   6.24230E-06  RO4003C
+
+
+
+                    EXCITATION BY INCIDENT PLANE ELECTROMAGNETIC WAVE
+
+ Name:                          TM_illumination
+ Source index:                  1
+ Frequency in Hz:               FREQ =    7.22500E+09
+ Wavelength in m:               LAMBDA =  4.14938E-02
+ Direction of incidence:        THETA =   30.00  PHI =   90.00
+ Polarisation:                  LINEAR
+ Axial ratio:                   V =      0.0000
+ Polarisation angle:            ETA =    0.00
+ Direction of propagation:      BETA0X =  0.00000E+00
+   (unit vector)                BETA0Y = -5.00000E-01
+                                BETA0Z = -8.66025E-01
+ Wave number:                   BETA0  = ( 1.51425E+02 +j 0.00000E+00)
+ Phase reference point in m:    x =  0.00000E+00, y =  0.00000E+00, z =  0.00000E+00
+ Field strength in V/m:         |E0X| =  0.00000E+00   ARG(E0X) =     0.00
+   (Phase in degrees)           |E0Y| =  8.66025E-01   ARG(E0Y) =   180.00
+                                |E0Z| =  5.00000E-01   ARG(E0Z) =     0.00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+               All segments and metallic triangles are perfectly conducting.
+
+
+               DATA FOR STORAGE OF THE MATRIX
+
+ Storage using single precision
+
+ Memory requirement for MoM matrix: 3456 rows * 5267 columns = 18202752 complex numbers
+ For the MoM matrix, a memory of 18202752 complex numbers is used (i.e. 138.876 MByte)
+ Storing the matrix and solving the linear set of equations in main memory (storage scheme 1)
+
+ Coupling MoM-FEM is taken into account
+ Memory requirement for the FEM coupling: 47.936 MByte
+
+ Non-zero entries in sparse FEM matrix: 248474 complex numbers
+ Memory requirement for the FEM matrix: 2.907 MByte (sparse symmetrical storage)
+
+
+     CPU time for calculation of the MoM matrix elements:      29.042 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.089 seconds
+     Run time for preconditioning:       0.090 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  5.98921E+03
+
+               Floating point performance for LU decomposition:
+                            56.372 GFLOPS(SP) for CPU-time       1.944 seconds
+                            56.372 GFLOPS(SP) for run-time       1.944 seconds
+
+     CPU time for calculation of the FEM matrix elements:       0.065 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 2050
+               Multilevel LU/diagonal preconditioner for the FEM/MoM
+               Number of rows in preconditioning matrix:              3920
+               Non-zero entries in preconditioning matrix:           43312
+               With SuperLU (complete storage)
+               Non-zero entries in LU factors:                      240606
+               Memory usage for the preconditioning: 3.723 MByte
+
+     CPU time for preconditioning:       0.067 seconds
+     Run time for preconditioning:       0.067 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH FGMRES      
+
+ Maximum number of iterations:                   1500
+ Stopping criterion (vector norm):        2.00000E-03
+
+     A total of 249.429 MByte of memory has been allocated dynamically
+     (peak memory usage of 249.429 MByte so far)
+
+     Stopping after 9 iterations with a minimum residuum of  1.85935E-03
+
+     CPU time for solving the linear set of equations:       6.224 seconds
+     Run time for solving the linear set of equations:       6.224 seconds
+
+
+
+                              POWER BUDGET IN THE DIELECTRIC (in Watt)
+
+              Integration of the normal component of the power density vector pointing into the
+              respective medium over the surface of the dielectric body (MoM surface equiv. principle)
+              or volume integral for the corresponding medium (FEM and MoM volume equiv. principle)
+
+              medium   power dens.   metallic      network       waveguide     source        source         power loss
+                       integral      losses        losses       backw. power   losses        power          in medium
+          Free space    unknown     0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00      unknown  
+             RO4003C  2.99304E-09   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00   0.00000E+00    2.99304E-09
+
+
+
+                              SUMMARY OF LOSSES
+
+          Metal and layered dielectric:               0.0000E+00 W
+          Dielectric:                                 2.9930E-09 W
+          Mismatch at feed:                           0.0000E+00 W
+          Non-radiating networks:                     0.0000E+00 W
+          Cables:                                     0.0000E+00 W
+          Passive waveguide and modal ports:          0.0000E+00 W
+          Equivalent sources:                         0.0000E+00 W
+                                                     -------------
+                Sum of all losses:                    2.9930E-09 W
+
+
+     Memory requirement for the fast method for far field calculations: 576.672 kByte
+
+
+ Far field request with name: FarField1
+
+
+                     FAST METHOD FOR FAR FIELD CALCULATIONS
+
+                                    enabled
+
+
+      VALUES OF THE SCATTERED ELECTRIC FIELD STRENGTH IN THE FAR FIELD in V
+                    Factor e^(-j*Re{BETA}*R)/R not considered
+
+      LOCATION           ETHETA             EPHI           scattering cross section          POLARISATION
+   THETA    PHI      magn.    phase     magn.    phase        in m*m                     axial r. angle   direction
+    0.00   90.00   1.914E-02   41.90  1.842E-05   70.10      4.60572E-03                 0.0005     0.05   LINEAR
+    1.00   90.00   1.637E-02   38.32  1.708E-05   68.95      3.36889E-03                 0.0005     0.05   LINEAR
+    2.00   90.00   1.377E-02   33.56  1.568E-05   67.70      2.38330E-03                 0.0006     0.05   LINEAR
+    3.00   90.00   1.139E-02   27.07  1.423E-05   66.29      1.62962E-03                 0.0008     0.06   LINEAR
+    4.00   90.00   9.297E-03   17.95  1.275E-05   64.68      1.08626E-03                 0.0010     0.05   LINEAR
+    5.00   90.00   7.621E-03    5.06  1.124E-05   62.74      7.29931E-04                 0.0012     0.05   LINEAR
+    6.00   90.00   6.533E-03  -12.28  9.722E-06   60.31      5.36312E-04                 0.0014     0.03   LINEAR
+    7.00   90.00   6.184E-03  -32.38  8.213E-06   57.12      4.80615E-04                 0.0013     0.00   LINEAR
+    8.00   90.00   6.544E-03  -51.09  6.735E-06   52.65      5.38176E-04                 0.0010    -0.01   LINEAR
+    9.00   90.00   7.383E-03  -65.60  5.325E-06   45.95      6.84979E-04                 0.0007    -0.02   LINEAR
+   10.00   90.00   8.454E-03  -76.03  4.049E-06   35.04      8.98135E-04                 0.0004    -0.01   LINEAR
+   11.00   90.00   9.592E-03  -83.50  3.053E-06   16.28      1.15629E-03                 0.0003    -0.00   LINEAR
+   12.00   90.00   1.070E-02  -89.02  2.619E-06  -12.62      1.43999E-03                 0.0002     0.00   LINEAR
+   13.00   90.00   1.174E-02  -93.24  2.938E-06  -41.62      1.73189E-03                 0.0002     0.01   LINEAR
+   14.00   90.00   1.267E-02  -96.61  3.765E-06  -60.43      2.01702E-03                 0.0002     0.01   LINEAR
+   15.00   90.00   1.348E-02  -99.38  4.794E-06  -71.17      2.28283E-03                 0.0002     0.02   LINEAR
+   16.00   90.00   1.416E-02 -101.75  5.871E-06  -77.52      2.51926E-03                 0.0002     0.02   LINEAR
+   17.00   90.00   1.471E-02 -103.84  6.932E-06  -81.48      2.71871E-03                 0.0002     0.02   LINEAR
+   18.00   90.00   1.513E-02 -105.72  7.946E-06  -84.02      2.87593E-03                 0.0002     0.03   LINEAR
+   19.00   90.00   1.542E-02 -107.48  8.897E-06  -85.66      2.98786E-03                 0.0002     0.03   LINEAR
+   20.00   90.00   1.559E-02 -109.15  9.775E-06  -86.67      3.05349E-03                 0.0002     0.03   LINEAR
+   21.00   90.00   1.564E-02 -110.78  1.057E-05  -87.22      3.07356E-03                 0.0003     0.04   LINEAR
+   22.00   90.00   1.558E-02 -112.40  1.129E-05  -87.40      3.05036E-03                 0.0003     0.04   LINEAR
+   23.00   90.00   1.542E-02 -114.04  1.193E-05  -87.28      2.98746E-03                 0.0003     0.04   LINEAR
+   24.00   90.00   1.516E-02 -115.72  1.249E-05  -86.90      2.88938E-03                 0.0004     0.04   LINEAR
+   25.00   90.00   1.482E-02 -117.49  1.297E-05  -86.29      2.76139E-03                 0.0005     0.04   LINEAR
+   26.00   90.00   1.441E-02 -119.36  1.337E-05  -85.47      2.60922E-03                 0.0005     0.04   LINEAR
+   27.00   90.00   1.393E-02 -121.37  1.370E-05  -84.43      2.43881E-03                 0.0006     0.05   LINEAR
+   28.00   90.00   1.340E-02 -123.54  1.397E-05  -83.20      2.25609E-03                 0.0007     0.05   LINEAR
+   29.00   90.00   1.282E-02 -125.91  1.418E-05  -81.78      2.06680E-03                 0.0008     0.05   LINEAR
+   30.00   90.00   1.222E-02 -128.53  1.434E-05  -80.16      1.87633E-03                 0.0009     0.04   LINEAR
+   31.00   90.00   1.160E-02 -131.43  1.445E-05  -78.36      1.68958E-03                 0.0010     0.04   LINEAR
+   32.00   90.00   1.096E-02 -134.65  1.453E-05  -76.38      1.51087E-03                 0.0011     0.04   LINEAR
+   33.00   90.00   1.034E-02 -138.26  1.458E-05  -74.21      1.34383E-03                 0.0013  -179.96   LINEAR
+   34.00   90.00   9.737E-03 -142.30  1.461E-05  -71.88      1.19145E-03                 0.0014  -179.97   LINEAR
+   35.00   90.00   9.167E-03 -146.80  1.464E-05  -69.39      1.05595E-03                 0.0016  -179.98   LINEAR
+   36.00   90.00   8.644E-03 -151.81  1.466E-05  -66.76      9.38883E-04                 0.0017  -179.99   LINEAR
+   37.00   90.00   8.181E-03 -157.32  1.468E-05  -64.00      8.41133E-04                 0.0018   179.99   LINEAR
+   38.00   90.00   7.792E-03 -163.31  1.472E-05  -61.14      7.62953E-04                 0.0018   179.98   LINEAR
+   39.00   90.00   7.485E-03 -169.69  1.477E-05  -58.21      7.04040E-04                 0.0018   179.96   LINEAR
+   40.00   90.00   7.267E-03 -176.34  1.485E-05  -55.22      6.63600E-04                 0.0017   179.94   LINEAR
+   41.00   90.00   7.139E-03  176.92  1.495E-05  -52.22      6.40426E-04                 0.0016   179.92   LINEAR
+   42.00   90.00   7.097E-03  170.26  1.508E-05  -49.23      6.32976E-04                 0.0014   179.91   LINEAR
+   43.00   90.00   7.133E-03  163.86  1.524E-05  -46.28      6.39454E-04                 0.0011   179.89   LINEAR
+   44.00   90.00   7.236E-03  157.85  1.543E-05  -43.40      6.57887E-04                 0.0008   179.89   LINEAR
+   45.00   90.00   7.390E-03  152.33  1.564E-05  -40.61      6.86194E-04                 0.0005   179.88   LINEAR
+   46.00   90.00   7.581E-03  147.32  1.587E-05  -37.93      7.22259E-04                 0.0002   179.88   LINEAR
+   47.00   90.00   7.797E-03  142.82  1.613E-05  -35.37      7.63985E-04                 0.0001   179.88   LINEAR
+   48.00   90.00   8.025E-03  138.82  1.639E-05  -32.94      8.09349E-04                 0.0003   179.88   LINEAR
+   49.00   90.00   8.255E-03  135.26  1.667E-05  -30.66      8.56443E-04                 0.0005   179.89   LINEAR
+   50.00   90.00   8.479E-03  132.10  1.696E-05  -28.51      9.03508E-04                 0.0007   179.89   LINEAR
+   51.00   90.00   8.690E-03  129.29  1.725E-05  -26.51      9.48963E-04                 0.0008   179.90   LINEAR
+   52.00   90.00   8.882E-03  126.79  1.754E-05  -24.66      9.91422E-04                 0.0009   179.90   LINEAR
+   53.00   90.00   9.052E-03  124.56  1.782E-05  -22.93      1.02970E-03                 0.0011   179.90   LINEAR
+   54.00   90.00   9.197E-03  122.56  1.810E-05  -21.34      1.06283E-03                 0.0012   179.91   LINEAR
+   55.00   90.00   9.314E-03  120.75  1.836E-05  -19.88      1.09005E-03                 0.0013   179.91   LINEAR
+   56.00   90.00   9.402E-03  119.13  1.862E-05  -18.53      1.11079E-03                 0.0013   179.92   LINEAR
+   57.00   90.00   9.460E-03  117.64  1.886E-05  -17.30      1.12468E-03                 0.0014   179.92   LINEAR
+   58.00   90.00   9.489E-03  116.29  1.908E-05  -16.16      1.13154E-03                 0.0015   179.92   LINEAR
+   59.00   90.00   9.488E-03  115.05  1.929E-05  -15.13      1.13132E-03                 0.0016   179.92   LINEAR
+   60.00   90.00   9.458E-03  113.90  1.947E-05  -14.19      1.12415E-03                 0.0016   179.93   LINEAR
+   61.00   90.00   9.400E-03  112.84  1.964E-05  -13.33      1.11026E-03                 0.0017   179.93   LINEAR
+   62.00   90.00   9.313E-03  111.84  1.979E-05  -12.55      1.09000E-03                 0.0018   179.93   LINEAR
+   63.00   90.00   9.201E-03  110.90  1.992E-05  -11.85      1.06379E-03                 0.0018   179.93   LINEAR
+   64.00   90.00   9.063E-03  110.01  2.003E-05  -11.21      1.03215E-03                 0.0019   179.93   LINEAR
+   65.00   90.00   8.901E-03  109.16  2.013E-05  -10.63      9.95621E-04                 0.0020   179.94   LINEAR
+   66.00   90.00   8.717E-03  108.34  2.021E-05  -10.11      9.54806E-04                 0.0020   179.94   LINEAR
+   67.00   90.00   8.511E-03  107.54  2.027E-05   -9.65      9.10318E-04                 0.0021   179.94   LINEAR
+   68.00   90.00   8.286E-03  106.75  2.032E-05   -9.23      8.62787E-04                 0.0022   179.94   LINEAR
+   69.00   90.00   8.043E-03  105.97  2.036E-05   -8.86      8.12837E-04                 0.0023   179.94   LINEAR
+   70.00   90.00   7.782E-03  105.19  2.038E-05   -8.53      7.61087E-04                 0.0024   179.94   LINEAR
+   71.00   90.00   7.507E-03  104.39  2.040E-05   -8.24      7.08135E-04                 0.0025   179.94   LINEAR
+   72.00   90.00   7.217E-03  103.57  2.040E-05   -7.99      6.54557E-04                 0.0026   179.94   LINEAR
+   73.00   90.00   6.915E-03  102.71  2.040E-05   -7.77      6.00897E-04                 0.0028   179.94   LINEAR
+   74.00   90.00   6.602E-03  101.81  2.039E-05   -7.57      5.47670E-04                 0.0029   179.94   LINEAR
+   75.00   90.00   6.278E-03  100.84  2.038E-05   -7.41      4.95352E-04                 0.0031   179.94   LINEAR
+   76.00   90.00   5.947E-03   99.79  2.037E-05   -7.27      4.44386E-04                 0.0033   179.94   LINEAR
+   77.00   90.00   5.608E-03   98.64  2.035E-05   -7.15      3.95173E-04                 0.0035   179.94   LINEAR
+   78.00   90.00   5.263E-03   97.35  2.033E-05   -7.05      3.48081E-04                 0.0037   179.94   LINEAR
+   79.00   90.00   4.914E-03   95.90  2.032E-05   -6.97      3.03440E-04                 0.0040   179.95   LINEAR
+   80.00   90.00   4.562E-03   94.23  2.031E-05   -6.91      2.61542E-04                 0.0044   179.95   LINEAR
+   81.00   90.00   4.209E-03   92.29  2.030E-05   -6.86      2.22649E-04                 0.0048   179.96   LINEAR
+   82.00   90.00   3.857E-03   89.99  2.029E-05   -6.82      1.86987E-04                 0.0052   179.96   LINEAR
+   83.00   90.00   3.509E-03   87.22  2.030E-05   -6.79      1.54756E-04                 0.0058   179.98   LINEAR
+   84.00   90.00   3.168E-03   83.84  2.031E-05   -6.77      1.26123E-04                 0.0064   180.00   LINEAR
+   85.00   90.00   2.838E-03   79.64  2.032E-05   -6.76      1.01231E-04                 0.0071  -179.97   LINEAR
+   86.00   90.00   2.526E-03   74.34  2.035E-05   -6.75      8.01974E-05                 0.0080  -179.93   LINEAR
+   87.00   90.00   2.241E-03   67.59  2.038E-05   -6.74      6.31175E-05                 0.0088  -179.86   LINEAR
+   88.00   90.00   1.996E-03   58.99  2.042E-05   -6.74      5.00639E-05                 0.0093  -179.76   LINEAR
+   89.00   90.00   1.808E-03   48.29  2.048E-05   -6.74      4.10886E-05                 0.0093  -179.63   LINEAR
+   90.00   90.00   1.698E-03   35.65  2.054E-05   -6.73      3.62245E-05                 0.0082     0.51   LINEAR
+    0.00  270.00   1.914E-02 -138.10  1.842E-05 -109.90      4.60572E-03                 0.0005  -179.95   LINEAR
+    1.00  270.00   2.205E-02 -135.33  1.970E-05 -108.82      6.11025E-03                 0.0004  -179.95   LINEAR
+    2.00  270.00   2.507E-02 -133.14  2.089E-05 -107.78      7.89554E-03                 0.0004     0.04   LINEAR
+    3.00  270.00   2.817E-02 -131.37  2.200E-05 -106.76      9.97070E-03                 0.0003     0.04   LINEAR
+    4.00  270.00   3.134E-02 -129.92  2.302E-05 -105.76      1.23405E-02                 0.0003     0.04   LINEAR
+    5.00  270.00   3.456E-02 -128.71  2.393E-05 -104.77      1.50052E-02                 0.0003     0.04   LINEAR
+    6.00  270.00   3.780E-02 -127.71  2.474E-05 -103.76      1.79600E-02                 0.0003     0.03   LINEAR
+    7.00  270.00   4.107E-02 -126.85  2.544E-05 -102.74      2.11950E-02                 0.0003     0.03   LINEAR
+    8.00  270.00   4.433E-02 -126.13  2.603E-05 -101.69      2.46955E-02                 0.0002     0.03   LINEAR
+    9.00  270.00   4.757E-02 -125.51  2.651E-05 -100.62      2.84415E-02                 0.0002     0.03   LINEAR
+   10.00  270.00   5.078E-02 -124.98  2.687E-05  -99.51      3.24087E-02                 0.0002     0.03   LINEAR
+   11.00  270.00   5.394E-02 -124.53  2.711E-05  -98.36      3.65679E-02                 0.0002     0.03   LINEAR
+   12.00  270.00   5.704E-02 -124.14  2.724E-05  -97.17      4.08862E-02                 0.0002     0.02   LINEAR
+   13.00  270.00   6.006E-02 -123.81  2.726E-05  -95.93      4.53272E-02                 0.0002     0.02   LINEAR
+   14.00  270.00   6.298E-02 -123.53  2.716E-05  -94.63      4.98514E-02                 0.0002     0.02   LINEAR
+   15.00  270.00   6.581E-02 -123.29  2.697E-05  -93.27      5.44172E-02                 0.0002     0.02   LINEAR
+   16.00  270.00   6.851E-02 -123.09  2.667E-05  -91.85      5.89815E-02                 0.0002     0.02   LINEAR
+   17.00  270.00   7.109E-02 -122.92  2.628E-05  -90.36      6.35004E-02                 0.0002     0.02   LINEAR
+   18.00  270.00   7.352E-02 -122.79  2.580E-05  -88.79      6.79300E-02                 0.0002     0.02   LINEAR
+   19.00  270.00   7.581E-02 -122.69  2.524E-05  -87.14      7.22270E-02                 0.0002     0.02   LINEAR
+   20.00  270.00   7.795E-02 -122.61  2.461E-05  -85.39      7.63496E-02                 0.0002     0.01   LINEAR
+   21.00  270.00   7.992E-02 -122.56  2.391E-05  -83.55      8.02581E-02                 0.0002     0.01   LINEAR
+   22.00  270.00   8.172E-02 -122.53  2.315E-05  -81.60      8.39157E-02                 0.0002     0.01   LINEAR
+   23.00  270.00   8.334E-02 -122.52  2.234E-05  -79.54      8.72887E-02                 0.0002     0.01   LINEAR
+   24.00  270.00   8.479E-02 -122.53  2.150E-05  -77.34      9.03472E-02                 0.0002     0.01   LINEAR
+   25.00  270.00   8.606E-02 -122.55  2.062E-05  -75.02      9.30655E-02                 0.0002     0.01   LINEAR
+   26.00  270.00   8.714E-02 -122.60  1.972E-05  -72.54      9.54225E-02                 0.0002     0.01   LINEAR
+   27.00  270.00   8.804E-02 -122.66  1.881E-05  -69.91      9.74014E-02                 0.0002     0.01   LINEAR
+   28.00  270.00   8.875E-02 -122.73  1.789E-05  -67.10      9.89906E-02                 0.0002     0.01   LINEAR
+   29.00  270.00   8.929E-02 -122.82  1.697E-05  -64.10      1.00183E-01                 0.0002     0.01   LINEAR
+   30.00  270.00   8.964E-02 -122.93  1.606E-05  -60.91      1.00976E-01                 0.0002     0.00   LINEAR
+   31.00  270.00   8.982E-02 -123.05  1.517E-05  -57.49      1.01373E-01                 0.0002     0.00   LINEAR
+   32.00  270.00   8.982E-02 -123.18  1.431E-05  -53.85      1.01379E-01                 0.0001     0.00   LINEAR
+   33.00  270.00   8.965E-02 -123.32  1.347E-05  -49.95      1.01006E-01                 0.0001     0.00   LINEAR
+   34.00  270.00   8.933E-02 -123.48  1.267E-05  -45.80      1.00267E-01                 0.0001     0.00   LINEAR
+   35.00  270.00   8.884E-02 -123.65  1.192E-05  -41.38      9.91798E-02                 0.0001     0.00   LINEAR
+   36.00  270.00   8.820E-02 -123.83  1.121E-05  -36.67      9.77653E-02                 0.0001     0.00   LINEAR
+   37.00  270.00   8.742E-02 -124.02  1.055E-05  -31.68      9.60458E-02                 0.0001    -0.00   LINEAR
+   38.00  270.00   8.651E-02 -124.22  9.946E-06  -26.41      9.40461E-02                 0.0001    -0.00   LINEAR
+   39.00  270.00   8.547E-02 -124.44  9.395E-06  -20.86      9.17923E-02                 0.0001    -0.00   LINEAR
+   40.00  270.00   8.430E-02 -124.66  8.899E-06  -15.06      8.93115E-02                 0.0001    -0.00   LINEAR
+   41.00  270.00   8.303E-02 -124.90  8.460E-06   -9.02      8.66316E-02                 0.0001    -0.00   LINEAR
+   42.00  270.00   8.165E-02 -125.15  8.075E-06   -2.77      8.37804E-02                 0.0001    -0.00   LINEAR
+   43.00  270.00   8.018E-02 -125.41  7.744E-06    3.65      8.07858E-02                 0.0001    -0.00   LINEAR
+   44.00  270.00   7.862E-02 -125.67  7.463E-06   10.19      7.76748E-02                 0.0001    -0.00   LINEAR
+   45.00  270.00   7.698E-02 -125.96  7.230E-06   16.82      7.44741E-02                 0.0001    -0.00   LINEAR
+   46.00  270.00   7.528E-02 -126.25  7.041E-06   23.49      7.12087E-02                 0.0000    -0.00   LINEAR
+   47.00  270.00   7.351E-02 -126.55  6.893E-06   30.16      6.79028E-02                 0.0000    -0.00   LINEAR
+   48.00  270.00   7.169E-02 -126.86  6.781E-06   36.80      6.45788E-02                 0.0000    -0.01   LINEAR
+   49.00  270.00   6.982E-02 -127.19  6.704E-06   43.37      6.12576E-02                 0.0000    -0.01   LINEAR
+   50.00  270.00   6.791E-02 -127.53  6.657E-06   49.86      5.79582E-02                 0.0000    -0.01   LINEAR
+   51.00  270.00   6.598E-02 -127.88  6.639E-06   56.23      5.46981E-02                 0.0000    -0.01   LINEAR
+   52.00  270.00   6.401E-02 -128.24  6.647E-06   62.46      5.14926E-02                 0.0000    -0.01   LINEAR
+   53.00  270.00   6.203E-02 -128.62  6.680E-06   68.55      4.83555E-02                 0.0000    -0.01   LINEAR
+   54.00  270.00   6.004E-02 -129.01  6.736E-06   74.48      4.52986E-02                 0.0000    -0.01   LINEAR
+   55.00  270.00   5.804E-02 -129.41  6.814E-06   80.24      4.23320E-02                 0.0001    -0.01   LINEAR
+   56.00  270.00   5.604E-02 -129.83  6.913E-06   85.80      3.94641E-02                 0.0001    -0.01   LINEAR
+   57.00  270.00   5.404E-02 -130.27  7.032E-06   91.17      3.67019E-02                 0.0001    -0.01   LINEAR
+   58.00  270.00   5.205E-02 -130.72  7.169E-06   96.32      3.40506E-02                 0.0001    -0.01   LINEAR
+   59.00  270.00   5.008E-02 -131.19  7.324E-06  101.26      3.15141E-02                 0.0001    -0.01   LINEAR
+   60.00  270.00   4.812E-02 -131.68  7.494E-06  105.98      2.90952E-02                 0.0001    -0.00   LINEAR
+   61.00  270.00   4.618E-02 -132.19  7.679E-06  110.47      2.67954E-02                 0.0001    -0.00   LINEAR
+   62.00  270.00   4.426E-02 -132.73  7.877E-06  114.74      2.46152E-02                 0.0002    -0.00   LINEAR
+   63.00  270.00   4.237E-02 -133.29  8.085E-06  118.77      2.25542E-02                 0.0002    -0.00   LINEAR
+   64.00  270.00   4.050E-02 -133.88  8.303E-06  122.58      2.06111E-02                 0.0002    -0.00   LINEAR
+   65.00  270.00   3.866E-02 -134.50  8.528E-06  126.17      1.87840E-02                 0.0002    -0.00   LINEAR
+   66.00  270.00   3.686E-02 -135.16  8.758E-06  129.55      1.70705E-02                 0.0002   180.00   LINEAR
+   67.00  270.00   3.508E-02 -135.85  8.991E-06  132.72      1.54676E-02                 0.0003   180.00   LINEAR
+   68.00  270.00   3.334E-02 -136.60  9.225E-06  135.69      1.39720E-02                 0.0003  -180.00   LINEAR
+   69.00  270.00   3.164E-02 -137.39  9.459E-06  138.46      1.25801E-02                 0.0003  -180.00   LINEAR
+   70.00  270.00   2.997E-02 -138.24  9.691E-06  141.06      1.12879E-02                 0.0003  -180.00   LINEAR
+   71.00  270.00   2.834E-02 -139.16  9.919E-06  143.48      1.00915E-02                 0.0003  -180.00   LINEAR
+   72.00  270.00   2.674E-02 -140.15  1.014E-05  145.74      8.98685E-03                 0.0004  -179.99   LINEAR
+   73.00  270.00   2.518E-02 -141.24  1.036E-05  147.84      7.96986E-03                 0.0004  -179.99   LINEAR
+   74.00  270.00   2.366E-02 -142.44  1.056E-05  149.79      7.03646E-03                 0.0004  -179.99   LINEAR
+   75.00  270.00   2.218E-02 -143.76  1.076E-05  151.60      6.18267E-03                 0.0004  -179.99   LINEAR
+   76.00  270.00   2.074E-02 -145.23  1.095E-05  153.27      5.40464E-03                 0.0005  -179.99   LINEAR
+   77.00  270.00   1.934E-02 -146.88  1.112E-05  154.82      4.69865E-03                 0.0005  -179.98   LINEAR
+   78.00  270.00   1.798E-02 -148.74  1.129E-05  156.25      4.06116E-03                 0.0005  -179.98   LINEAR
+   79.00  270.00   1.666E-02 -150.87  1.143E-05  157.57      3.48883E-03                 0.0005  -179.98   LINEAR
+   80.00  270.00   1.540E-02 -153.32  1.157E-05  158.78      2.97853E-03                 0.0006  -179.97   LINEAR
+   81.00  270.00   1.418E-02 -156.15  1.169E-05  159.88      2.52739E-03                 0.0006  -179.97   LINEAR
+   82.00  270.00   1.303E-02 -159.47  1.179E-05  160.88      2.13276E-03                 0.0006  -179.96   LINEAR
+   83.00  270.00   1.194E-02 -163.37  1.188E-05  161.79      1.79226E-03                 0.0006  -179.95   LINEAR
+   84.00  270.00   1.094E-02 -167.98  1.195E-05  162.61      1.50378E-03                 0.0005  -179.95   LINEAR
+   85.00  270.00   1.004E-02 -173.43  1.200E-05  163.33      1.26546E-03                 0.0005  -179.94   LINEAR
+   86.00  270.00   9.252E-03 -179.84  1.204E-05  163.98      1.07575E-03                 0.0004  -179.93   LINEAR
+   87.00  270.00   8.618E-03  172.72  1.206E-05  164.54      9.33356E-04                 0.0002  -179.92   LINEAR
+   88.00  270.00   8.163E-03  164.30  1.206E-05  165.02      8.37270E-04                 0.0000  -179.92   LINEAR
+   89.00  270.00   7.913E-03  155.16  1.204E-05  165.43      7.86771E-04                 0.0003  -179.91   LINEAR
+   90.00  270.00   7.886E-03  145.71  1.201E-05  165.75      7.81424E-04                 0.0005  -179.92   LINEAR
+
+   Integration of the normal component of the Poynting vector in the angular
+   grid DTHETA =    1.00 deg. and DPHI =  180.00 deg. (182 sample points)
+     angular range THETA        angular range PHI       radiated power
+    -0.50 ..  90.50 deg.       0.00 .. 360.00 deg.     1.32329E-05 Watt
+     0.00 ..  90.00 deg.      90.00 .. 270.00 deg.     6.61527E-06 Watt
+   Polarisation dependent radiated power:
+        horizontal polarisation:    9.93876E-13 Watt (  0.00 %)
+        vertical polarisation:      6.61527E-06 Watt (100.00 %)
+        S polarisation:             3.30748E-06 Watt ( 50.00 %)
+        Z polarisation:             3.30779E-06 Watt ( 50.00 %)
+        left hand circular pol.:    3.30789E-06 Watt ( 50.00 %)
+        right hand circular pol.:   3.30738E-06 Watt ( 50.00 %)
+
+ read from buffer:
+EN       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                    SUMMARY OF REQUIRED TIMES IN SECONDS
+
+                                                   CPU-time       runtime
+ Reading and constructing the geometry                0.090         0.090
+ Checking the geometry                                0.022         0.022
+ Initialisation of the Green's function               0.000         0.000
+ Calculation of coupling for PO/Fock                  0.001         0.001
+ Transformation to equivalent sources                 0.000         0.000
+ Ray launching/tracing phase of RL-GO                 0.000         0.000
+ Ray tracing phase of faceted UTD                     0.000         0.000
+ Calculation of matrix elements                      29.150        29.150
+ Calculation of right-hand side vector                0.011         0.011
+ Preconditioning system of linear equations           0.156         0.156
+ Solution of the system of linear equations           6.224         6.224
+ Calculation of characteristic modes                  0.000         0.000
+ Write/Read solution coefficients (.str file)         0.032         0.032
+ Determination of surface currents                    0.000         0.000
+ Calculation of impedances/powers/losses              0.025         0.026
+ Calculation of averaged SAR values                   0.000         0.000
+ Calculation of power receiving antenna               0.000         0.000
+ Calculation of cable coupling                        0.001         0.002
+ Calculation of error estimates                       0.000         0.000
+ Calculation of electric near field                   0.000         0.000
+ Calculation of magnetic near field                   0.000         0.000
+ Calculation of far field                             0.590         0.589
+                                    other             0.104         0.103
+                                               ------------  ------------
+                                 total times:        36.406        36.406
+                       (total times in hours:         0.010         0.010)
+
+ Peak memory usage during the whole solution: 249.489 MByte
+
+Finished: 2026-12-03 16:56:03

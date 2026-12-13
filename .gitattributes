@@ -1,0 +1,4 @@
+/.gitattributes text eol=lf
+submission/** -text -diff
+images/*.png binary
+*.md text eol=lf
